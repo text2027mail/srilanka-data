@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-11-29 19:19:24 IST",
+  "last_updated":"2026-11-30 03:27:09 IST",
   "movies":[
     {
       "name":"Adaraneeya Tharuwak",
@@ -319,92 +319,92 @@
     {
       "name":"Godzilla Minus Zero",
       "slug":"godzilla-minus-zero",
-      "totalGross":3365850.0,
-      "totalTickets":1441,
-      "totalShows":101,
-      "totalSeats":13630,
-      "occupancy":10.57
+      "totalGross":3391950.0,
+      "totalTickets":1454,
+      "totalShows":104,
+      "totalSeats":14049,
+      "occupancy":10.35
     },
     {
       "name":"COCO",
       "slug":"coco",
-      "totalGross":190600.0,
-      "totalTickets":232,
-      "totalShows":46,
-      "totalSeats":9447,
-      "occupancy":2.46
+      "totalGross":191400.0,
+      "totalTickets":234,
+      "totalShows":55,
+      "totalSeats":11165,
+      "occupancy":2.1
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":70378250.0,
-      "totalTickets":51900,
-      "totalShows":1225,
-      "totalSeats":214634,
-      "occupancy":24.18
+      "totalGross":70448700.0,
+      "totalTickets":51941,
+      "totalShows":1234,
+      "totalSeats":216014,
+      "occupancy":24.05
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":185505350.0,
-      "totalTickets":286454,
-      "totalShows":8419,
-      "totalSeats":1655209,
-      "occupancy":17.31
+      "totalGross":185569000.0,
+      "totalTickets":286542,
+      "totalShows":8436,
+      "totalSeats":1658693,
+      "occupancy":17.28
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
-      "totalGross":257100.0,
-      "totalTickets":290,
-      "totalShows":29,
-      "totalSeats":4483,
-      "occupancy":6.47
+      "totalGross":271000.0,
+      "totalTickets":310,
+      "totalShows":34,
+      "totalSeats":5215,
+      "occupancy":5.94
     },
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":3668800.0,
-      "totalTickets":4164,
-      "totalShows":556,
-      "totalSeats":94254,
-      "occupancy":4.42
+      "totalGross":3684500.0,
+      "totalTickets":4190,
+      "totalShows":567,
+      "totalSeats":96438,
+      "occupancy":4.34
     },
     {
       "name":"O.M: Operation Mole",
       "slug":"om-operation-mole",
       "totalGross":10444100.0,
       "totalTickets":10880,
-      "totalShows":393,
-      "totalSeats":76157,
-      "occupancy":14.29
+      "totalShows":397,
+      "totalSeats":76922,
+      "occupancy":14.14
     },
     {
       "name":"Appakutty",
       "slug":"appakutty",
       "totalGross":237700.0,
       "totalTickets":261,
-      "totalShows":49,
-      "totalSeats":8334,
-      "occupancy":3.13
+      "totalShows":50,
+      "totalSeats":8512,
+      "occupancy":3.07
     },
     {
       "name":"Scene",
       "slug":"scene",
-      "totalGross":32843400.0,
-      "totalTickets":34274,
-      "totalShows":884,
-      "totalSeats":174195,
-      "occupancy":19.68
+      "totalGross":32847950.0,
+      "totalTickets":34281,
+      "totalShows":885,
+      "totalSeats":174329,
+      "occupancy":19.66
     },
     {
       "name":"Focker-In-Law",
       "slug":"focker-in-law",
-      "totalGross":380800.0,
-      "totalTickets":237,
-      "totalShows":24,
-      "totalSeats":3598,
-      "occupancy":6.59
+      "totalGross":407200.0,
+      "totalTickets":248,
+      "totalShows":28,
+      "totalSeats":4167,
+      "occupancy":5.95
     },
     {
       "name":"Agnijaya",
@@ -418,29 +418,29 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5029000.0,
-      "totalTickets":2582,
-      "totalShows":99,
-      "totalSeats":14545,
-      "occupancy":17.75
+      "totalGross":5062300.0,
+      "totalTickets":2608,
+      "totalShows":101,
+      "totalSeats":14800,
+      "occupancy":17.62
     },
     {
       "name":"Jailer 2",
       "slug":"jailer-2",
-      "totalGross":120950350.0,
-      "totalTickets":96457,
-      "totalShows":2467,
-      "totalSeats":451314,
+      "totalGross":120954350.0,
+      "totalTickets":96462,
+      "totalShows":2468,
+      "totalSeats":451447,
       "occupancy":21.37
     },
     {
       "name":"Yeh Prem Mol Liya",
       "slug":"yeh-prem-mol-liya",
-      "totalGross":237800.0,
-      "totalTickets":121,
-      "totalShows":11,
-      "totalSeats":663,
-      "occupancy":18.25
+      "totalGross":240000.0,
+      "totalTickets":123,
+      "totalShows":12,
+      "totalSeats":774,
+      "occupancy":15.89
     },
     {
       "name":"Rahai Jeewithe",
