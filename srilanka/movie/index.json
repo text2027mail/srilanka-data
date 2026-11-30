@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-11-30 03:27:09 IST",
+  "last_updated":"2026-11-30 09:14:23 IST",
   "movies":[
     {
       "name":"Adaraneeya Tharuwak",
@@ -319,92 +319,92 @@
     {
       "name":"Godzilla Minus Zero",
       "slug":"godzilla-minus-zero",
-      "totalGross":3391950.0,
-      "totalTickets":1454,
-      "totalShows":104,
-      "totalSeats":14049,
-      "occupancy":10.35
+      "totalGross":3451450.0,
+      "totalTickets":1484,
+      "totalShows":108,
+      "totalSeats":14391,
+      "occupancy":10.31
     },
     {
       "name":"COCO",
       "slug":"coco",
-      "totalGross":191400.0,
-      "totalTickets":234,
-      "totalShows":55,
-      "totalSeats":11165,
-      "occupancy":2.1
+      "totalGross":193000.0,
+      "totalTickets":238,
+      "totalShows":65,
+      "totalSeats":13294,
+      "occupancy":1.79
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":70448700.0,
-      "totalTickets":51941,
-      "totalShows":1234,
-      "totalSeats":216014,
-      "occupancy":24.05
+      "totalGross":70768500.0,
+      "totalTickets":52087,
+      "totalShows":1258,
+      "totalSeats":220887,
+      "occupancy":23.58
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":185569000.0,
-      "totalTickets":286542,
-      "totalShows":8436,
-      "totalSeats":1658693,
-      "occupancy":17.28
+      "totalGross":185663150.0,
+      "totalTickets":286699,
+      "totalShows":8473,
+      "totalSeats":1665932,
+      "occupancy":17.21
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
-      "totalGross":271000.0,
-      "totalTickets":310,
-      "totalShows":34,
-      "totalSeats":5215,
-      "occupancy":5.94
+      "totalGross":280050.0,
+      "totalTickets":324,
+      "totalShows":39,
+      "totalSeats":5925,
+      "occupancy":5.47
     },
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":3684500.0,
-      "totalTickets":4190,
-      "totalShows":567,
-      "totalSeats":96438,
-      "occupancy":4.34
+      "totalGross":3705300.0,
+      "totalTickets":4220,
+      "totalShows":584,
+      "totalSeats":99657,
+      "occupancy":4.23
     },
     {
       "name":"O.M: Operation Mole",
       "slug":"om-operation-mole",
-      "totalGross":10444100.0,
-      "totalTickets":10880,
-      "totalShows":397,
-      "totalSeats":76922,
-      "occupancy":14.14
+      "totalGross":10451800.0,
+      "totalTickets":10889,
+      "totalShows":413,
+      "totalSeats":79789,
+      "occupancy":13.65
     },
     {
       "name":"Appakutty",
       "slug":"appakutty",
       "totalGross":237700.0,
       "totalTickets":261,
-      "totalShows":50,
-      "totalSeats":8512,
-      "occupancy":3.07
+      "totalShows":51,
+      "totalSeats":8805,
+      "occupancy":2.96
     },
     {
       "name":"Scene",
       "slug":"scene",
-      "totalGross":32847950.0,
-      "totalTickets":34281,
-      "totalShows":885,
-      "totalSeats":174329,
-      "occupancy":19.66
+      "totalGross":32851150.0,
+      "totalTickets":34285,
+      "totalShows":887,
+      "totalSeats":174559,
+      "occupancy":19.64
     },
     {
       "name":"Focker-In-Law",
       "slug":"focker-in-law",
       "totalGross":407200.0,
       "totalTickets":248,
-      "totalShows":28,
-      "totalSeats":4167,
-      "occupancy":5.95
+      "totalShows":31,
+      "totalSeats":4576,
+      "occupancy":5.42
     },
     {
       "name":"Agnijaya",
@@ -418,56 +418,56 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5062300.0,
-      "totalTickets":2608,
-      "totalShows":101,
-      "totalSeats":14800,
-      "occupancy":17.62
+      "totalGross":5113600.0,
+      "totalTickets":2640,
+      "totalShows":107,
+      "totalSeats":15931,
+      "occupancy":16.57
     },
     {
       "name":"Jailer 2",
       "slug":"jailer-2",
-      "totalGross":120954350.0,
-      "totalTickets":96462,
-      "totalShows":2468,
-      "totalSeats":451447,
-      "occupancy":21.37
+      "totalGross":120955950.0,
+      "totalTickets":96464,
+      "totalShows":2470,
+      "totalSeats":451694,
+      "occupancy":21.36
     },
     {
       "name":"Yeh Prem Mol Liya",
       "slug":"yeh-prem-mol-liya",
-      "totalGross":240000.0,
-      "totalTickets":123,
-      "totalShows":12,
-      "totalSeats":774,
-      "occupancy":15.89
+      "totalGross":241100.0,
+      "totalTickets":124,
+      "totalShows":13,
+      "totalSeats":800,
+      "occupancy":15.5
     },
     {
       "name":"Rahai Jeewithe",
       "slug":"rahai-jeewithe",
-      "totalGross":107100.0,
-      "totalTickets":215,
-      "totalShows":87,
-      "totalSeats":17166,
-      "occupancy":1.25
+      "totalGross":108900.0,
+      "totalTickets":219,
+      "totalShows":88,
+      "totalSeats":17340,
+      "occupancy":1.26
     },
     {
       "name":"Heart of the Beast",
       "slug":"heart-of-the-beast",
-      "totalGross":9029000.0,
-      "totalTickets":6152,
-      "totalShows":506,
-      "totalSeats":59526,
+      "totalGross":9038600.0,
+      "totalTickets":6160,
+      "totalShows":507,
+      "totalSeats":59618,
       "occupancy":10.33
     },
     {
       "name":"Drummer Boy",
       "slug":"drummer-boy",
-      "totalGross":33000.0,
-      "totalTickets":25,
-      "totalShows":9,
-      "totalSeats":1228,
-      "occupancy":2.04
+      "totalGross":38400.0,
+      "totalTickets":28,
+      "totalShows":13,
+      "totalSeats":1566,
+      "occupancy":1.79
     },
     {
       "name":"Swapna Sundari",
@@ -483,9 +483,9 @@
       "slug":"ebenezer-a-christmas-carol",
       "totalGross":1035800.0,
       "totalTickets":777,
-      "totalShows":97,
-      "totalSeats":11186,
-      "occupancy":6.95
+      "totalShows":99,
+      "totalSeats":11376,
+      "occupancy":6.83
     },
     {
       "name":"Teardrop Nation: Episode 1 and 2",
@@ -823,11 +823,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":2654600.0,
-      "totalTickets":1210,
-      "totalShows":42,
-      "totalSeats":4440,
-      "occupancy":27.25
+      "totalGross":2688800.0,
+      "totalTickets":1228,
+      "totalShows":43,
+      "totalSeats":4520,
+      "occupancy":27.17
     },
     {
       "name":"Angel And The Badman",
