@@ -1,23 +1,23 @@
 {
-  "last_updated":"2026-12-07 09:20:39 IST",
+  "last_updated":"2026-12-07 21:52:45 IST",
   "movies":[
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":4508650.0,
-      "totalTickets":5158,
-      "totalShows":742,
-      "totalSeats":125953,
-      "occupancy":4.1
+      "totalGross":4538650.0,
+      "totalTickets":5193,
+      "totalShows":745,
+      "totalSeats":126474,
+      "occupancy":4.11
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
-      "totalGross":391250.0,
-      "totalTickets":464,
-      "totalShows":63,
-      "totalSeats":9355,
-      "occupancy":4.96
+      "totalGross":393650.0,
+      "totalTickets":467,
+      "totalShows":64,
+      "totalSeats":9570,
+      "occupancy":4.88
     },
     {
       "name":"Eka Gei Sokari",
@@ -40,10 +40,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":189807400.0,
-      "totalTickets":293473,
-      "totalShows":8841,
-      "totalSeats":1738682,
+      "totalGross":189843400.0,
+      "totalTickets":293513,
+      "totalShows":8842,
+      "totalSeats":1738826,
       "occupancy":16.88
     },
     {
@@ -58,20 +58,20 @@
     {
       "name":"Train",
       "slug":"train",
-      "totalGross":850050.0,
-      "totalTickets":1060,
-      "totalShows":78,
-      "totalSeats":15625,
-      "occupancy":6.78
+      "totalGross":872850.0,
+      "totalTickets":1079,
+      "totalShows":80,
+      "totalSeats":16066,
+      "occupancy":6.72
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":77010400.0,
-      "totalTickets":56075,
-      "totalShows":1512,
-      "totalSeats":268276,
-      "occupancy":20.9
+      "totalGross":77128200.0,
+      "totalTickets":56141,
+      "totalShows":1517,
+      "totalSeats":269099,
+      "occupancy":20.86
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
@@ -94,11 +94,11 @@
     {
       "name":"O.M: Operation Mole",
       "slug":"om-operation-mole",
-      "totalGross":11058450.0,
-      "totalTickets":11390,
-      "totalShows":505,
-      "totalSeats":94441,
-      "occupancy":12.06
+      "totalGross":11066150.0,
+      "totalTickets":11397,
+      "totalShows":506,
+      "totalSeats":94552,
+      "occupancy":12.05
     },
     {
       "name":"Swapna Sundari",
@@ -123,9 +123,9 @@
       "slug":"maatrubhumi-may-war-rest-in-peace",
       "totalGross":83200.0,
       "totalTickets":62,
-      "totalShows":14,
-      "totalSeats":1640,
-      "occupancy":3.78
+      "totalShows":15,
+      "totalSeats":1774,
+      "occupancy":3.49
     },
     {
       "name":"COCO",
