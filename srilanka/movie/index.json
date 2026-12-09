@@ -1,95 +1,95 @@
 {
-  "last_updated":"2026-12-09 10:36:38 IST",
+  "last_updated":"2026-12-10 03:15:30 IST",
   "movies":[
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":4624150.0,
-      "totalTickets":5277,
-      "totalShows":770,
-      "totalSeats":130548,
-      "occupancy":4.04
+      "totalGross":4640050.0,
+      "totalTickets":5302,
+      "totalShows":778,
+      "totalSeats":131795,
+      "occupancy":4.02
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
       "totalGross":393650.0,
       "totalTickets":467,
-      "totalShows":64,
-      "totalSeats":9570,
-      "occupancy":4.88
+      "totalShows":65,
+      "totalSeats":9785,
+      "occupancy":4.77
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":5393900.0,
-      "totalTickets":8804,
-      "totalShows":301,
-      "totalSeats":59148,
-      "occupancy":14.88
+      "totalGross":5497500.0,
+      "totalTickets":8979,
+      "totalShows":318,
+      "totalSeats":63289,
+      "occupancy":14.19
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":373050.0,
-      "totalTickets":457,
-      "totalShows":100,
-      "totalSeats":19430,
-      "occupancy":2.35
+      "totalGross":386250.0,
+      "totalTickets":481,
+      "totalShows":107,
+      "totalSeats":20340,
+      "occupancy":2.36
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":190170050.0,
-      "totalTickets":294019,
-      "totalShows":8933,
-      "totalSeats":1756701,
-      "occupancy":16.74
+      "totalGross":190235950.0,
+      "totalTickets":294086,
+      "totalShows":8943,
+      "totalSeats":1758424,
+      "occupancy":16.72
     },
     {
       "name":"Hello Kadhal",
       "slug":"hello-kadhal",
-      "totalGross":160650.0,
-      "totalTickets":201,
-      "totalShows":58,
-      "totalSeats":10202,
-      "occupancy":1.97
+      "totalGross":166650.0,
+      "totalTickets":207,
+      "totalShows":62,
+      "totalSeats":10846,
+      "occupancy":1.91
     },
     {
       "name":"Train",
       "slug":"train",
-      "totalGross":908250.0,
-      "totalTickets":1120,
-      "totalShows":105,
-      "totalSeats":20796,
-      "occupancy":5.39
+      "totalGross":909850.0,
+      "totalTickets":1122,
+      "totalShows":108,
+      "totalSeats":21208,
+      "occupancy":5.29
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":77590350.0,
-      "totalTickets":56365,
-      "totalShows":1570,
-      "totalSeats":279969,
-      "occupancy":20.13
+      "totalGross":77701150.0,
+      "totalTickets":56423,
+      "totalShows":1578,
+      "totalSeats":281192,
+      "occupancy":20.07
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":6537600.0,
-      "totalTickets":3435,
-      "totalShows":183,
-      "totalSeats":26523,
-      "occupancy":12.95
+      "totalGross":6549700.0,
+      "totalTickets":3446,
+      "totalShows":184,
+      "totalSeats":26666,
+      "occupancy":12.92
     },
     {
       "name":"Focker-In-Law",
       "slug":"focker-in-law",
-      "totalGross":862700.0,
-      "totalTickets":480,
-      "totalShows":65,
-      "totalSeats":9037,
-      "occupancy":5.31
+      "totalGross":879100.0,
+      "totalTickets":494,
+      "totalShows":68,
+      "totalSeats":9417,
+      "occupancy":5.25
     },
     {
       "name":"O.M: Operation Mole",
@@ -132,9 +132,9 @@
       "slug":"coco",
       "totalGross":218600.0,
       "totalTickets":283,
-      "totalShows":109,
-      "totalSeats":22144,
-      "occupancy":1.28
+      "totalShows":110,
+      "totalSeats":22337,
+      "occupancy":1.27
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -175,11 +175,11 @@
     {
       "name":"Godzilla Minus Zero",
       "slug":"godzilla-minus-zero",
-      "totalGross":4168050.0,
-      "totalTickets":1841,
-      "totalShows":148,
-      "totalSeats":18180,
-      "occupancy":10.13
+      "totalGross":4210250.0,
+      "totalTickets":1861,
+      "totalShows":151,
+      "totalSeats":18599,
+      "occupancy":10.01
     },
     {
       "name":"Adaraneeya Tharuwak",
@@ -546,9 +546,9 @@
       "slug":"rahai-jeewithe",
       "totalGross":112500.0,
       "totalTickets":227,
-      "totalShows":92,
-      "totalSeats":17996,
-      "occupancy":1.26
+      "totalShows":93,
+      "totalSeats":18129,
+      "occupancy":1.25
     },
     {
       "name":"Drummer Boy",
