@@ -1,14 +1,14 @@
 {
-  "last_updated":"2026-12-13 12:09:28 IST",
+  "last_updated":"2026-12-14 03:49:22 IST",
   "movies":[
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5046850.0,
-      "totalTickets":5734,
-      "totalShows":821,
-      "totalSeats":138367,
-      "occupancy":4.14
+      "totalGross":5052550.0,
+      "totalTickets":5743,
+      "totalShows":826,
+      "totalSeats":139209,
+      "occupancy":4.13
     },
     {
       "name":"Sanda Dadayama",
@@ -22,29 +22,29 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":10294900.0,
-      "totalTickets":16239,
-      "totalShows":545,
-      "totalSeats":109155,
-      "occupancy":14.88
+      "totalGross":10379550.0,
+      "totalTickets":16376,
+      "totalShows":569,
+      "totalSeats":114950,
+      "occupancy":14.25
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":668000.0,
-      "totalTickets":1089,
-      "totalShows":169,
-      "totalSeats":34861,
-      "occupancy":3.12
+      "totalGross":683400.0,
+      "totalTickets":1103,
+      "totalShows":176,
+      "totalSeats":36027,
+      "occupancy":3.06
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":192126150.0,
-      "totalTickets":297054,
-      "totalShows":9085,
-      "totalSeats":1785665,
-      "occupancy":16.64
+      "totalGross":192148400.0,
+      "totalTickets":297086,
+      "totalShows":9095,
+      "totalSeats":1787042,
+      "occupancy":16.62
     },
     {
       "name":"Hello Kadhal",
@@ -60,26 +60,26 @@
       "slug":"train",
       "totalGross":1041500.0,
       "totalTickets":1260,
-      "totalShows":131,
-      "totalSeats":25241,
-      "occupancy":4.99
+      "totalShows":132,
+      "totalSeats":25384,
+      "occupancy":4.96
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":79883650.0,
-      "totalTickets":57733,
-      "totalShows":1647,
-      "totalSeats":292113,
-      "occupancy":19.76
+      "totalGross":79963600.0,
+      "totalTickets":57769,
+      "totalShows":1654,
+      "totalSeats":293253,
+      "occupancy":19.7
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":7153100.0,
-      "totalTickets":3790,
-      "totalShows":212,
-      "totalSeats":30470,
+      "totalGross":7173400.0,
+      "totalTickets":3797,
+      "totalShows":213,
+      "totalSeats":30511,
       "occupancy":12.44
     },
     {
@@ -132,18 +132,18 @@
       "slug":"coco",
       "totalGross":245400.0,
       "totalTickets":315,
-      "totalShows":115,
-      "totalSeats":23060,
-      "occupancy":1.37
+      "totalShows":117,
+      "totalSeats":23467,
+      "occupancy":1.34
     },
     {
       "name":"Ebenezer: A Christmas Carol",
       "slug":"ebenezer-a-christmas-carol",
-      "totalGross":1561100.0,
-      "totalTickets":1082,
-      "totalShows":133,
-      "totalSeats":14132,
-      "occupancy":7.66
+      "totalGross":1565900.0,
+      "totalTickets":1086,
+      "totalShows":135,
+      "totalSeats":14383,
+      "occupancy":7.55
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
@@ -175,11 +175,11 @@
     {
       "name":"Godzilla Minus Zero",
       "slug":"godzilla-minus-zero",
-      "totalGross":4330550.0,
-      "totalTickets":1955,
-      "totalShows":160,
-      "totalSeats":19376,
-      "occupancy":10.09
+      "totalGross":4336550.0,
+      "totalTickets":1961,
+      "totalShows":162,
+      "totalSeats":19490,
+      "occupancy":10.06
     },
     {
       "name":"Adaraneeya Tharuwak",
@@ -571,38 +571,38 @@
     {
       "name":"Mr Bhaarath",
       "slug":"mr-bhaarath",
-      "totalGross":158100.0,
-      "totalTickets":182,
-      "totalShows":29,
-      "totalSeats":5383,
+      "totalGross":159900.0,
+      "totalTickets":188,
+      "totalShows":30,
+      "totalSeats":5561,
       "occupancy":3.38
     },
     {
       "name":"Makkal Kaavalan",
       "slug":"makkal-kaavalan",
-      "totalGross":92800.0,
-      "totalTickets":89,
-      "totalShows":27,
-      "totalSeats":5018,
-      "occupancy":1.77
+      "totalGross":95200.0,
+      "totalTickets":92,
+      "totalShows":29,
+      "totalSeats":5296,
+      "occupancy":1.74
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
       "totalGross":107600.0,
       "totalTickets":54,
-      "totalShows":16,
-      "totalSeats":1382,
-      "occupancy":3.91
+      "totalShows":17,
+      "totalSeats":1608,
+      "occupancy":3.36
     },
     {
       "name":"Annamalai",
       "slug":"annamalai",
-      "totalGross":51300.0,
-      "totalTickets":51,
-      "totalShows":13,
-      "totalSeats":2382,
-      "occupancy":2.14
+      "totalGross":53400.0,
+      "totalTickets":54,
+      "totalShows":16,
+      "totalSeats":2754,
+      "occupancy":1.96
     },
     {
       "name":"Arivu",
