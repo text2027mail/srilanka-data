@@ -1,41 +1,41 @@
 {
-  "last_updated":"2026-12-15 02:51:58 IST",
+  "last_updated":"2026-12-16 06:07:00 IST",
   "movies":[
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":4792150.0,
-      "totalTickets":7213,
-      "totalShows":959,
-      "totalSeats":199185,
-      "occupancy":3.62
+      "totalGross":4827950.0,
+      "totalTickets":7274,
+      "totalShows":1004,
+      "totalSeats":209250,
+      "occupancy":3.48
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":95304650.0,
-      "totalTickets":135572,
-      "totalShows":9761,
-      "totalSeats":1918656,
-      "occupancy":7.07
+      "totalGross":95311550.0,
+      "totalTickets":135581,
+      "totalShows":9775,
+      "totalSeats":1921953,
+      "occupancy":7.05
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
       "totalGross":158800.0,
       "totalTickets":222,
-      "totalShows":108,
-      "totalSeats":16798,
-      "occupancy":1.32
+      "totalShows":109,
+      "totalSeats":16991,
+      "occupancy":1.31
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":181850.0,
-      "totalTickets":288,
-      "totalShows":269,
-      "totalSeats":53367,
-      "occupancy":0.54
+      "totalGross":191750.0,
+      "totalTickets":321,
+      "totalShows":283,
+      "totalSeats":56899,
+      "occupancy":0.56
     },
     {
       "name":"Train",
@@ -60,17 +60,17 @@
       "slug":"kotu",
       "totalGross":1797000.0,
       "totalTickets":2109,
-      "totalShows":1032,
-      "totalSeats":172943,
-      "occupancy":1.22
+      "totalShows":1041,
+      "totalSeats":174632,
+      "occupancy":1.21
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":43518400.0,
-      "totalTickets":27476,
-      "totalShows":2069,
-      "totalSeats":363222,
+      "totalGross":43519900.0,
+      "totalTickets":27477,
+      "totalShows":2070,
+      "totalSeats":363366,
       "occupancy":7.56
     },
     {
@@ -166,11 +166,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":2735600.0,
-      "totalTickets":1300,
-      "totalShows":61,
-      "totalSeats":6598,
-      "occupancy":19.7
+      "totalGross":2762200.0,
+      "totalTickets":1314,
+      "totalShows":62,
+      "totalSeats":6694,
+      "occupancy":19.63
     },
     {
       "name":"The Further Mis-Adventures of Cliff Booth",
@@ -1161,6 +1161,24 @@
       "totalShows":4,
       "totalSeats":468,
       "occupancy":0.0
+    },
+    {
+      "name":"Avengers: Doomsday",
+      "slug":"avengers-doomsday",
+      "totalGross":28263100.0,
+      "totalTickets":22368,
+      "totalShows":226,
+      "totalSeats":40043,
+      "occupancy":55.86
+    },
+    {
+      "name":"Dune: Part Three",
+      "slug":"dune-part-three",
+      "totalGross":2317600.0,
+      "totalTickets":675,
+      "totalShows":17,
+      "totalSeats":2692,
+      "occupancy":25.07
     },
     {
       "name":"Gunmaaster G9",
