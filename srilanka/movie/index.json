@@ -1,50 +1,50 @@
 {
-  "last_updated":"2026-12-16 21:11:15 IST",
+  "last_updated":"2026-12-17 04:46:01 IST",
   "movies":[
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5124250.0,
-      "totalTickets":5848,
-      "totalShows":857,
-      "totalSeats":143853,
-      "occupancy":4.07
+      "totalGross":5126350.0,
+      "totalTickets":5855,
+      "totalShows":861,
+      "totalSeats":144630,
+      "occupancy":4.05
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
       "totalGross":412550.0,
       "totalTickets":488,
-      "totalShows":71,
-      "totalSeats":10697,
-      "occupancy":4.56
+      "totalShows":72,
+      "totalSeats":10890,
+      "occupancy":4.48
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":11770550.0,
-      "totalTickets":18531,
-      "totalShows":738,
-      "totalSeats":151095,
-      "occupancy":12.26
+      "totalGross":11882350.0,
+      "totalTickets":18691,
+      "totalShows":753,
+      "totalSeats":154766,
+      "occupancy":12.08
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
       "totalGross":862450.0,
       "totalTickets":1424,
-      "totalShows":231,
-      "totalSeats":48395,
-      "occupancy":2.94
+      "totalShows":234,
+      "totalSeats":49203,
+      "occupancy":2.89
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":192905900.0,
-      "totalTickets":298405,
-      "totalShows":9214,
-      "totalSeats":1809516,
-      "occupancy":16.49
+      "totalGross":192934200.0,
+      "totalTickets":298447,
+      "totalShows":9220,
+      "totalSeats":1810542,
+      "occupancy":16.48
     },
     {
       "name":"Hello Kadhal",
@@ -67,11 +67,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":80671050.0,
-      "totalTickets":58182,
-      "totalShows":1696,
-      "totalSeats":299596,
-      "occupancy":19.42
+      "totalGross":80676950.0,
+      "totalTickets":58187,
+      "totalShows":1698,
+      "totalSeats":299847,
+      "occupancy":19.41
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
@@ -573,18 +573,18 @@
       "slug":"mr-bhaarath",
       "totalGross":226550.0,
       "totalTickets":246,
-      "totalShows":43,
-      "totalSeats":7547,
-      "occupancy":3.26
+      "totalShows":44,
+      "totalSeats":7725,
+      "occupancy":3.18
     },
     {
       "name":"Makkal Kaavalan",
       "slug":"makkal-kaavalan",
-      "totalGross":129200.0,
-      "totalTickets":139,
-      "totalShows":60,
-      "totalSeats":10972,
-      "occupancy":1.27
+      "totalGross":130800.0,
+      "totalTickets":141,
+      "totalShows":62,
+      "totalSeats":11250,
+      "occupancy":1.25
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
@@ -1152,6 +1152,24 @@
       "totalShows":1,
       "totalSeats":96,
       "occupancy":23.96
+    },
+    {
+      "name":"Avengers: Doomsday",
+      "slug":"avengers-doomsday",
+      "totalGross":15545100.0,
+      "totalTickets":12598,
+      "totalShows":110,
+      "totalSeats":19390,
+      "occupancy":64.97
+    },
+    {
+      "name":"Dune: Part Three",
+      "slug":"dune-part-three",
+      "totalGross":1042800.0,
+      "totalTickets":336,
+      "totalShows":7,
+      "totalSeats":1224,
+      "occupancy":27.45
     },
     {
       "name":"I'm Game",
