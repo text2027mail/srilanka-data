@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-18 18:56:17 IST",
+  "last_updated":"2026-12-19 00:48:33 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -1066,20 +1066,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":58928600.0,
-      "totalTickets":46983,
-      "totalShows":444,
-      "totalSeats":76965,
-      "occupancy":61.04
+      "totalGross":60562050.0,
+      "totalTickets":47989,
+      "totalShows":463,
+      "totalSeats":79888,
+      "occupancy":60.07
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":7245850.0,
-      "totalTickets":2248,
-      "totalShows":48,
-      "totalSeats":7311,
-      "occupancy":30.75
+      "totalGross":7651650.0,
+      "totalTickets":2357,
+      "totalShows":50,
+      "totalSeats":7759,
+      "occupancy":30.38
     },
     {
       "name":"Naza",
