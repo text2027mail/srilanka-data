@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-19 00:48:33 IST",
+  "last_updated":"2026-12-19 05:25:38 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":193253900.0,
-      "totalTickets":298878,
-      "totalShows":9253,
-      "totalSeats":1817392,
-      "occupancy":16.45
+      "totalGross":193438800.0,
+      "totalTickets":299101,
+      "totalShows":9263,
+      "totalSeats":1818864,
+      "occupancy":16.44
     },
     {
       "name":"Ahasa Tharam",
@@ -355,10 +355,10 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":80813950.0,
-      "totalTickets":58279,
-      "totalShows":1706,
-      "totalSeats":301016,
+      "totalGross":80916650.0,
+      "totalTickets":58374,
+      "totalShows":1710,
+      "totalSeats":301582,
       "occupancy":19.36
     },
     {
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5153150.0,
-      "totalTickets":5912,
-      "totalShows":876,
-      "totalSeats":147224,
-      "occupancy":4.02
+      "totalGross":5165750.0,
+      "totalTickets":5932,
+      "totalShows":880,
+      "totalSeats":147774,
+      "occupancy":4.01
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -625,11 +625,11 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":7372200.0,
-      "totalTickets":3908,
-      "totalShows":231,
-      "totalSeats":32655,
-      "occupancy":11.97
+      "totalGross":7420300.0,
+      "totalTickets":3945,
+      "totalShows":232,
+      "totalSeats":32776,
+      "occupancy":12.04
     },
     {
       "name":"Godzilla Minus Zero",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":13199100.0,
-      "totalTickets":20543,
-      "totalShows":860,
-      "totalSeats":175405,
-      "occupancy":11.71
+      "totalGross":13530700.0,
+      "totalTickets":21002,
+      "totalShows":883,
+      "totalSeats":180359,
+      "occupancy":11.64
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":998000.0,
-      "totalTickets":1709,
-      "totalShows":261,
-      "totalSeats":55846,
-      "occupancy":3.06
+      "totalGross":1003200.0,
+      "totalTickets":1725,
+      "totalShows":266,
+      "totalSeats":57011,
+      "occupancy":3.03
     },
     {
       "name":"COCO",
@@ -744,9 +744,9 @@
       "slug":"sanda-dadayama",
       "totalGross":412550.0,
       "totalTickets":488,
-      "totalShows":73,
-      "totalSeats":11083,
-      "occupancy":4.4
+      "totalShows":74,
+      "totalSeats":11276,
+      "occupancy":4.33
     },
     {
       "name":"MaatruBhumi: May War Rest in Peace",
@@ -1014,18 +1014,18 @@
       "slug":"mr-bhaarath",
       "totalGross":226550.0,
       "totalTickets":246,
-      "totalShows":49,
-      "totalSeats":8375,
-      "occupancy":2.94
+      "totalShows":50,
+      "totalSeats":8472,
+      "occupancy":2.9
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
       "totalGross":165200.0,
       "totalTickets":78,
-      "totalShows":29,
-      "totalSeats":2838,
-      "occupancy":2.75
+      "totalShows":30,
+      "totalSeats":3028,
+      "occupancy":2.58
     },
     {
       "name":"Arivu",
@@ -1066,29 +1066,29 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":60562050.0,
-      "totalTickets":47989,
-      "totalShows":463,
-      "totalSeats":79888,
-      "occupancy":60.07
+      "totalGross":68988350.0,
+      "totalTickets":54480,
+      "totalShows":532,
+      "totalSeats":92406,
+      "occupancy":58.96
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":7651650.0,
-      "totalTickets":2357,
-      "totalShows":50,
-      "totalSeats":7759,
-      "occupancy":30.38
+      "totalGross":8409250.0,
+      "totalTickets":2606,
+      "totalShows":58,
+      "totalSeats":8732,
+      "occupancy":29.84
     },
     {
       "name":"Naza",
       "slug":"naza",
       "totalGross":12600.0,
       "totalTickets":7,
-      "totalShows":2,
-      "totalSeats":52,
-      "occupancy":13.46
+      "totalShows":3,
+      "totalSeats":78,
+      "occupancy":8.97
     },
     {
       "name":"Avatar: Fire and Ash",
@@ -1181,6 +1181,15 @@
       "occupancy":90.09
     },
     {
+      "name":"Love Bite",
+      "slug":"love-bite",
+      "totalGross":286400.0,
+      "totalTickets":305,
+      "totalShows":25,
+      "totalSeats":3560,
+      "occupancy":8.57
+    },
+    {
       "name":"Me Kathawath Ahanna",
       "slug":"me-kathawath-ahanna",
       "totalGross":1800.0,
@@ -1197,15 +1206,6 @@
       "totalShows":2,
       "totalSeats":232,
       "occupancy":100.0
-    },
-    {
-      "name":"Love Bite",
-      "slug":"love-bite",
-      "totalGross":261400.0,
-      "totalTickets":267,
-      "totalShows":20,
-      "totalSeats":2892,
-      "occupancy":9.23
     },
     {
       "name":"LISA - Always Lalisa ",
