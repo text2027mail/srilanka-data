@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-18 05:25:37 IST",
+  "last_updated":"2026-12-18 11:27:29 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -193,29 +193,29 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":12522650.0,
-      "totalTickets":19513,
-      "totalShows":818,
-      "totalSeats":167607,
-      "occupancy":11.64
+      "totalGross":12986150.0,
+      "totalTickets":20090,
+      "totalShows":854,
+      "totalSeats":174166,
+      "occupancy":11.53
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":193122700.0,
-      "totalTickets":298704,
-      "totalShows":9241,
-      "totalSeats":1814643,
-      "occupancy":16.46
+      "totalGross":193193100.0,
+      "totalTickets":298802,
+      "totalShows":9253,
+      "totalSeats":1817392,
+      "occupancy":16.44
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":957250.0,
-      "totalTickets":1597,
-      "totalShows":252,
-      "totalSeats":53290,
-      "occupancy":3.0
+      "totalGross":981500.0,
+      "totalTickets":1654,
+      "totalShows":261,
+      "totalSeats":55846,
+      "occupancy":2.96
     },
     {
       "name":"Train",
@@ -229,10 +229,10 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":80755450.0,
-      "totalTickets":58240,
-      "totalShows":1705,
-      "totalSeats":300872,
+      "totalGross":80813950.0,
+      "totalTickets":58279,
+      "totalShows":1706,
+      "totalSeats":301016,
       "occupancy":19.36
     },
     {
@@ -283,11 +283,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5138050.0,
-      "totalTickets":5876,
-      "totalShows":869,
-      "totalSeats":145866,
-      "occupancy":4.03
+      "totalGross":5146150.0,
+      "totalTickets":5891,
+      "totalShows":872,
+      "totalSeats":146411,
+      "occupancy":4.02
     },
     {
       "name":"Godzilla Minus Zero",
@@ -328,11 +328,11 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":5856300.0,
-      "totalTickets":2747,
-      "totalShows":62,
-      "totalSeats":6839,
-      "occupancy":40.17
+      "totalGross":6008300.0,
+      "totalTickets":2827,
+      "totalShows":63,
+      "totalSeats":6935,
+      "occupancy":40.76
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -1129,29 +1129,38 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":43497450.0,
-      "totalTickets":34950,
-      "totalShows":326,
-      "totalSeats":56434,
-      "occupancy":61.93
+      "totalGross":53078700.0,
+      "totalTickets":42146,
+      "totalShows":399,
+      "totalSeats":69103,
+      "occupancy":60.99
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":4872100.0,
-      "totalTickets":1497,
-      "totalShows":31,
-      "totalSeats":5096,
-      "occupancy":29.38
+      "totalGross":6374050.0,
+      "totalTickets":1994,
+      "totalShows":42,
+      "totalSeats":6550,
+      "occupancy":30.44
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":8600.0,
-      "totalTickets":11,
-      "totalShows":5,
-      "totalSeats":680,
-      "occupancy":1.62
+      "totalGross":18300.0,
+      "totalTickets":20,
+      "totalShows":14,
+      "totalSeats":1867,
+      "occupancy":1.07
+    },
+    {
+      "name":"Naza",
+      "slug":"naza",
+      "totalGross":12600.0,
+      "totalTickets":7,
+      "totalShows":2,
+      "totalSeats":52,
+      "occupancy":13.46
     },
     {
       "name":"Rocket",
@@ -1161,15 +1170,6 @@
       "totalShows":1,
       "totalSeats":105,
       "occupancy":43.81
-    },
-    {
-      "name":"Naza",
-      "slug":"naza",
-      "totalGross":9000.0,
-      "totalTickets":5,
-      "totalShows":1,
-      "totalSeats":26,
-      "occupancy":19.23
     },
     {
       "name":"Avatar: Fire and Ash",
