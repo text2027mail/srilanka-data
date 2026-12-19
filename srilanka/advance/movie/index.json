@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-19 21:03:15 IST",
+  "last_updated":"2026-12-20 01:57:47 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,11 +31,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":95859450.0,
-      "totalTickets":136378,
-      "totalShows":9842,
-      "totalSeats":1934392,
-      "occupancy":7.05
+      "totalGross":95892050.0,
+      "totalTickets":136434,
+      "totalShows":9859,
+      "totalSeats":1937700,
+      "occupancy":7.04
     },
     {
       "name":"Jailer 2",
@@ -364,10 +364,10 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":43967700.0,
-      "totalTickets":27798,
-      "totalShows":2087,
-      "totalSeats":365747,
+      "totalGross":44034400.0,
+      "totalTickets":27848,
+      "totalShows":2092,
+      "totalSeats":366569,
       "occupancy":7.6
     },
     {
@@ -375,9 +375,9 @@
       "slug":"kotu",
       "totalGross":1850400.0,
       "totalTickets":2190,
-      "totalShows":1067,
-      "totalSeats":179221,
-      "occupancy":1.22
+      "totalShows":1077,
+      "totalSeats":181050,
+      "occupancy":1.21
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -688,29 +688,29 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":6903200.0,
-      "totalTickets":9891,
-      "totalShows":1211,
-      "totalSeats":248716,
-      "occupancy":3.98
+      "totalGross":6970900.0,
+      "totalTickets":9967,
+      "totalShows":1267,
+      "totalSeats":260212,
+      "occupancy":3.83
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
       "totalGross":301750.0,
       "totalTickets":544,
-      "totalShows":329,
-      "totalSeats":67952,
-      "occupancy":0.8
+      "totalShows":345,
+      "totalSeats":71893,
+      "occupancy":0.76
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
       "totalGross":158800.0,
       "totalTickets":222,
-      "totalShows":112,
-      "totalSeats":17570,
-      "occupancy":1.26
+      "totalShows":113,
+      "totalSeats":17763,
+      "occupancy":1.25
     },
     {
       "name":"Train",
@@ -913,28 +913,28 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":92884000.0,
-      "totalTickets":69101,
-      "totalShows":841,
-      "totalSeats":145832,
-      "occupancy":47.38
+      "totalGross":97828950.0,
+      "totalTickets":72157,
+      "totalShows":959,
+      "totalSeats":165958,
+      "occupancy":43.48
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":181500.0,
-      "totalTickets":223,
-      "totalShows":61,
-      "totalSeats":9544,
-      "occupancy":2.34
+      "totalGross":185400.0,
+      "totalTickets":229,
+      "totalShows":75,
+      "totalSeats":12081,
+      "occupancy":1.9
     },
     {
       "name":"Makkal Kaavalan",
       "slug":"makkal-kaavalan",
       "totalGross":17700.0,
       "totalTickets":20,
-      "totalShows":77,
-      "totalSeats":13330,
+      "totalShows":79,
+      "totalSeats":13649,
       "occupancy":0.15
     },
     {
@@ -942,35 +942,35 @@
       "slug":"naza",
       "totalGross":3600.0,
       "totalTickets":2,
-      "totalShows":4,
-      "totalSeats":104,
-      "occupancy":1.92
+      "totalShows":5,
+      "totalSeats":130,
+      "occupancy":1.54
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":135300.0,
-      "totalTickets":69,
-      "totalShows":36,
-      "totalSeats":4148,
-      "occupancy":1.66
+      "totalGross":152300.0,
+      "totalTickets":86,
+      "totalShows":37,
+      "totalSeats":4297,
+      "occupancy":2.0
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":11979800.0,
-      "totalTickets":3596,
-      "totalShows":101,
-      "totalSeats":15384,
-      "occupancy":23.37
+      "totalGross":13363250.0,
+      "totalTickets":3961,
+      "totalShows":118,
+      "totalSeats":18397,
+      "occupancy":21.53
     },
     {
       "name":"Mr Bhaarath",
       "slug":"mr-bhaarath",
       "totalGross":8400.0,
       "totalTickets":16,
-      "totalShows":46,
-      "totalSeats":7113,
+      "totalShows":48,
+      "totalSeats":7391,
       "occupancy":0.22
     },
     {
