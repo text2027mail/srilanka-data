@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-19 05:25:38 IST",
+  "last_updated":"2026-12-19 11:17:31 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":193438800.0,
-      "totalTickets":299101,
-      "totalShows":9263,
-      "totalSeats":1818864,
-      "occupancy":16.44
+      "totalGross":193496650.0,
+      "totalTickets":299223,
+      "totalShows":9274,
+      "totalSeats":1821479,
+      "occupancy":16.43
     },
     {
       "name":"Ahasa Tharam",
@@ -355,11 +355,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":80916650.0,
-      "totalTickets":58374,
-      "totalShows":1710,
-      "totalSeats":301582,
-      "occupancy":19.36
+      "totalGross":81084550.0,
+      "totalTickets":58487,
+      "totalShows":1711,
+      "totalSeats":301726,
+      "occupancy":19.38
     },
     {
       "name":"Scene",
@@ -373,10 +373,10 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5165750.0,
-      "totalTickets":5932,
-      "totalShows":880,
-      "totalSeats":147774,
+      "totalGross":5178350.0,
+      "totalTickets":5948,
+      "totalShows":882,
+      "totalSeats":148208,
       "occupancy":4.01
     },
     {
@@ -454,11 +454,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":3600800.0,
-      "totalTickets":1708,
-      "totalShows":55,
-      "totalSeats":5872,
-      "occupancy":29.09
+      "totalGross":3669200.0,
+      "totalTickets":1744,
+      "totalShows":56,
+      "totalSeats":5968,
+      "occupancy":29.22
     },
     {
       "name":"John Doe",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":13530700.0,
-      "totalTickets":21002,
-      "totalShows":883,
-      "totalSeats":180359,
-      "occupancy":11.64
+      "totalGross":14387850.0,
+      "totalTickets":22257,
+      "totalShows":919,
+      "totalSeats":187007,
+      "occupancy":11.9
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1003200.0,
-      "totalTickets":1725,
-      "totalShows":266,
-      "totalSeats":57011,
-      "occupancy":3.03
+      "totalGross":1085650.0,
+      "totalTickets":1881,
+      "totalShows":277,
+      "totalSeats":59805,
+      "occupancy":3.15
     },
     {
       "name":"COCO",
@@ -1021,11 +1021,11 @@
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":165200.0,
-      "totalTickets":78,
-      "totalShows":30,
-      "totalSeats":3028,
-      "occupancy":2.58
+      "totalGross":184200.0,
+      "totalTickets":97,
+      "totalShows":31,
+      "totalSeats":3177,
+      "occupancy":3.05
     },
     {
       "name":"Arivu",
@@ -1066,20 +1066,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":68988350.0,
-      "totalTickets":54480,
-      "totalShows":532,
-      "totalSeats":92406,
-      "occupancy":58.96
+      "totalGross":77931700.0,
+      "totalTickets":61228,
+      "totalShows":601,
+      "totalSeats":104206,
+      "occupancy":58.76
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":8409250.0,
-      "totalTickets":2606,
-      "totalShows":58,
-      "totalSeats":8732,
-      "occupancy":29.84
+      "totalGross":9917150.0,
+      "totalTickets":3094,
+      "totalShows":69,
+      "totalSeats":10382,
+      "occupancy":29.8
     },
     {
       "name":"Naza",
@@ -1183,11 +1183,11 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":286400.0,
-      "totalTickets":305,
-      "totalShows":25,
-      "totalSeats":3560,
-      "occupancy":8.57
+      "totalGross":337700.0,
+      "totalTickets":382,
+      "totalShows":36,
+      "totalSeats":5591,
+      "occupancy":6.83
     },
     {
       "name":"Me Kathawath Ahanna",
