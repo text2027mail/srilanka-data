@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-20 05:06:09 IST",
+  "last_updated":"2026-12-20 11:14:26 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":193888350.0,
-      "totalTickets":299819,
-      "totalShows":9285,
-      "totalSeats":1823085,
-      "occupancy":16.45
+      "totalGross":193987650.0,
+      "totalTickets":300082,
+      "totalShows":9294,
+      "totalSeats":1825340,
+      "occupancy":16.44
     },
     {
       "name":"Ahasa Tharam",
@@ -355,11 +355,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":81206050.0,
-      "totalTickets":58588,
-      "totalShows":1713,
-      "totalSeats":301977,
-      "occupancy":19.4
+      "totalGross":81393550.0,
+      "totalTickets":58713,
+      "totalShows":1714,
+      "totalSeats":302121,
+      "occupancy":19.43
     },
     {
       "name":"Scene",
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5181150.0,
-      "totalTickets":5955,
-      "totalShows":886,
-      "totalSeats":148974,
-      "occupancy":4.0
+      "totalGross":5218050.0,
+      "totalTickets":6060,
+      "totalShows":890,
+      "totalSeats":149621,
+      "occupancy":4.05
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -445,11 +445,11 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":6008300.0,
-      "totalTickets":2827,
-      "totalShows":63,
-      "totalSeats":6935,
-      "occupancy":40.76
+      "totalGross":6190700.0,
+      "totalTickets":2923,
+      "totalShows":64,
+      "totalSeats":7031,
+      "occupancy":41.57
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":15166850.0,
-      "totalTickets":23606,
-      "totalShows":945,
-      "totalSeats":192723,
-      "occupancy":12.25
+      "totalGross":16069150.0,
+      "totalTickets":25176,
+      "totalShows":982,
+      "totalSeats":199435,
+      "occupancy":12.62
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1094350.0,
-      "totalTickets":1908,
-      "totalShows":282,
-      "totalSeats":60970,
-      "occupancy":3.13
+      "totalGross":1215950.0,
+      "totalTickets":2162,
+      "totalShows":292,
+      "totalSeats":63524,
+      "occupancy":3.4
     },
     {
       "name":"COCO",
@@ -913,38 +913,38 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":94790700.0,
-      "totalTickets":73773,
-      "totalShows":738,
-      "totalSeats":127899,
-      "occupancy":57.68
+      "totalGross":103156250.0,
+      "totalTickets":80461,
+      "totalShows":802,
+      "totalSeats":139019,
+      "occupancy":57.88
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":797550.0,
-      "totalTickets":853,
-      "totalShows":47,
-      "totalSeats":7220,
-      "occupancy":11.81
+      "totalGross":951650.0,
+      "totalTickets":1069,
+      "totalShows":59,
+      "totalSeats":9368,
+      "occupancy":11.41
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":11783850.0,
-      "totalTickets":3722,
-      "totalShows":84,
-      "totalSeats":12754,
-      "occupancy":29.18
+      "totalGross":13448450.0,
+      "totalTickets":4338,
+      "totalShows":96,
+      "totalSeats":14649,
+      "occupancy":29.61
     },
     {
       "name":"Mr Bhaarath",
       "slug":"mr-bhaarath",
-      "totalGross":226550.0,
-      "totalTickets":246,
+      "totalGross":228150.0,
+      "totalTickets":248,
       "totalShows":51,
       "totalSeats":8569,
-      "occupancy":2.87
+      "occupancy":2.89
     },
     {
       "name":"Linkin Park: Unshatter",
