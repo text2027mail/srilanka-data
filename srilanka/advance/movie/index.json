@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-20 21:16:39 IST",
+  "last_updated":"2026-12-21 02:07:48 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,11 +31,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":96086650.0,
-      "totalTickets":136633,
-      "totalShows":9864,
-      "totalSeats":1938728,
-      "occupancy":7.05
+      "totalGross":96186950.0,
+      "totalTickets":136732,
+      "totalShows":9887,
+      "totalSeats":1943161,
+      "occupancy":7.04
     },
     {
       "name":"Jailer 2",
@@ -364,20 +364,20 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":44108900.0,
-      "totalTickets":27908,
-      "totalShows":2092,
-      "totalSeats":366569,
-      "occupancy":7.61
+      "totalGross":44216000.0,
+      "totalTickets":27987,
+      "totalShows":2096,
+      "totalSeats":367257,
+      "occupancy":7.62
     },
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":1857300.0,
-      "totalTickets":2204,
-      "totalShows":1077,
-      "totalSeats":181050,
-      "occupancy":1.22
+      "totalGross":1861700.0,
+      "totalTickets":2215,
+      "totalShows":1087,
+      "totalSeats":182950,
+      "occupancy":1.21
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -436,11 +436,11 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":3926300.0,
-      "totalTickets":1891,
-      "totalShows":75,
-      "totalSeats":8225,
-      "occupancy":22.99
+      "totalGross":4108700.0,
+      "totalTickets":1987,
+      "totalShows":76,
+      "totalSeats":8321,
+      "occupancy":23.88
     },
     {
       "name":"Neera",
@@ -625,11 +625,11 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5591300.0,
-      "totalTickets":2900,
-      "totalShows":301,
-      "totalSeats":41769,
-      "occupancy":6.94
+      "totalGross":5619900.0,
+      "totalTickets":2922,
+      "totalShows":302,
+      "totalSeats":41890,
+      "occupancy":6.98
     },
     {
       "name":"Godzilla Minus Zero",
@@ -688,29 +688,29 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":7344300.0,
-      "totalTickets":10447,
-      "totalShows":1279,
-      "totalSeats":262556,
-      "occupancy":3.98
+      "totalGross":7525550.0,
+      "totalTickets":10621,
+      "totalShows":1347,
+      "totalSeats":276344,
+      "occupancy":3.84
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":318300.0,
-      "totalTickets":574,
-      "totalShows":348,
-      "totalSeats":72673,
-      "occupancy":0.79
+      "totalGross":325500.0,
+      "totalTickets":582,
+      "totalShows":367,
+      "totalSeats":77394,
+      "occupancy":0.75
     },
     {
       "name":"Sanda Dadayama",
       "slug":"sanda-dadayama",
       "totalGross":158800.0,
       "totalTickets":222,
-      "totalShows":113,
-      "totalSeats":17763,
-      "occupancy":1.25
+      "totalShows":114,
+      "totalSeats":17956,
+      "occupancy":1.24
     },
     {
       "name":"Train",
@@ -913,65 +913,65 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":105154300.0,
-      "totalTickets":77318,
-      "totalShows":1018,
-      "totalSeats":175676,
-      "occupancy":44.01
+      "totalGross":114134350.0,
+      "totalTickets":82684,
+      "totalShows":1197,
+      "totalSeats":206109,
+      "occupancy":40.12
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":205900.0,
-      "totalTickets":255,
-      "totalShows":77,
-      "totalSeats":12437,
-      "occupancy":2.05
+      "totalGross":248900.0,
+      "totalTickets":297,
+      "totalShows":95,
+      "totalSeats":15461,
+      "occupancy":1.92
     },
     {
       "name":"Makkal Kaavalan",
       "slug":"makkal-kaavalan",
       "totalGross":17700.0,
       "totalTickets":20,
-      "totalShows":79,
-      "totalSeats":13649,
-      "occupancy":0.15
+      "totalShows":82,
+      "totalSeats":14065,
+      "occupancy":0.14
     },
     {
       "name":"Naza",
       "slug":"naza",
       "totalGross":3600.0,
       "totalTickets":2,
-      "totalShows":5,
-      "totalSeats":130,
-      "occupancy":1.54
+      "totalShows":6,
+      "totalSeats":156,
+      "occupancy":1.28
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":152300.0,
-      "totalTickets":86,
-      "totalShows":37,
-      "totalSeats":4297,
-      "occupancy":2.0
+      "totalGross":167300.0,
+      "totalTickets":101,
+      "totalShows":38,
+      "totalSeats":4446,
+      "occupancy":2.27
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":13684750.0,
-      "totalTickets":4055,
-      "totalShows":119,
-      "totalSeats":18493,
-      "occupancy":21.93
+      "totalGross":15136150.0,
+      "totalTickets":4476,
+      "totalShows":141,
+      "totalSeats":21953,
+      "occupancy":20.39
     },
     {
       "name":"Mr Bhaarath",
       "slug":"mr-bhaarath",
       "totalGross":8400.0,
       "totalTickets":16,
-      "totalShows":48,
-      "totalSeats":7391,
-      "occupancy":0.22
+      "totalShows":50,
+      "totalSeats":7669,
+      "occupancy":0.21
     },
     {
       "name":"Linkin Park: Unshatter",
