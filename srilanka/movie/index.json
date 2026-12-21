@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-21 05:24:55 IST",
+  "last_updated":"2026-12-21 11:55:00 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":194295950.0,
-      "totalTickets":300412,
-      "totalShows":9305,
-      "totalSeats":1827061,
-      "occupancy":16.44
+      "totalGross":194378700.0,
+      "totalTickets":300560,
+      "totalShows":9317,
+      "totalSeats":1829776,
+      "occupancy":16.43
     },
     {
       "name":"Ahasa Tharam",
@@ -355,11 +355,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":81448550.0,
-      "totalTickets":58765,
-      "totalShows":1717,
-      "totalSeats":302665,
-      "occupancy":19.42
+      "totalGross":81585050.0,
+      "totalTickets":58856,
+      "totalShows":1718,
+      "totalSeats":302809,
+      "occupancy":19.44
     },
     {
       "name":"Scene",
@@ -374,10 +374,10 @@
       "name":"Kotu",
       "slug":"kotu",
       "totalGross":5233250.0,
-      "totalTickets":6101,
-      "totalShows":897,
-      "totalSeats":151035,
-      "occupancy":4.04
+      "totalTickets":6115,
+      "totalShows":900,
+      "totalSeats":151571,
+      "occupancy":4.03
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -454,11 +454,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":3669200.0,
-      "totalTickets":1744,
-      "totalShows":56,
-      "totalSeats":5968,
-      "occupancy":29.22
+      "totalGross":3836400.0,
+      "totalTickets":1832,
+      "totalShows":57,
+      "totalSeats":6064,
+      "occupancy":30.21
     },
     {
       "name":"John Doe",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":16795600.0,
-      "totalTickets":26485,
-      "totalShows":1014,
-      "totalSeats":206541,
-      "occupancy":12.82
+      "totalGross":17304200.0,
+      "totalTickets":27222,
+      "totalShows":1051,
+      "totalSeats":213372,
+      "occupancy":12.76
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1260800.0,
-      "totalTickets":2315,
-      "totalShows":301,
-      "totalSeats":65685,
-      "occupancy":3.52
+      "totalGross":1292500.0,
+      "totalTickets":2369,
+      "totalShows":312,
+      "totalSeats":68485,
+      "occupancy":3.46
     },
     {
       "name":"COCO",
@@ -913,29 +913,29 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":115063900.0,
-      "totalTickets":89172,
-      "totalShows":922,
-      "totalSeats":159169,
-      "occupancy":56.02
+      "totalGross":121741150.0,
+      "totalTickets":93873,
+      "totalShows":993,
+      "totalSeats":171577,
+      "occupancy":54.71
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":1451750.0,
-      "totalTickets":1554,
-      "totalShows":67,
-      "totalSeats":10596,
-      "occupancy":14.67
+      "totalGross":1506050.0,
+      "totalTickets":1625,
+      "totalShows":76,
+      "totalSeats":12413,
+      "occupancy":13.09
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":14718450.0,
-      "totalTickets":4700,
-      "totalShows":105,
-      "totalSeats":16225,
-      "occupancy":28.97
+      "totalGross":15654150.0,
+      "totalTickets":4972,
+      "totalShows":114,
+      "totalSeats":17527,
+      "occupancy":28.37
     },
     {
       "name":"Mr Bhaarath",
@@ -1041,18 +1041,18 @@
       "slug":"makkal-kaavalan",
       "totalGross":130800.0,
       "totalTickets":141,
-      "totalShows":67,
-      "totalSeats":11789,
-      "occupancy":1.2
+      "totalShows":68,
+      "totalSeats":11815,
+      "occupancy":1.19
     },
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":184200.0,
-      "totalTickets":97,
-      "totalShows":31,
-      "totalSeats":3177,
-      "occupancy":3.05
+      "totalGross":207200.0,
+      "totalTickets":120,
+      "totalShows":32,
+      "totalSeats":3326,
+      "occupancy":3.61
     },
     {
       "name":"Arivu",
@@ -1095,9 +1095,9 @@
       "slug":"naza",
       "totalGross":12600.0,
       "totalTickets":7,
-      "totalShows":3,
-      "totalSeats":78,
-      "occupancy":8.97
+      "totalShows":4,
+      "totalSeats":104,
+      "occupancy":6.73
     },
     {
       "name":"Avatar: Fire and Ash",
