@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-22 12:38:04 IST",
+  "last_updated":"2026-12-22 21:46:19 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5235550.0,
-      "totalTickets":6132,
-      "totalShows":906,
-      "totalSeats":152708,
-      "occupancy":4.02
+      "totalGross":5241600.0,
+      "totalTickets":6143,
+      "totalShows":908,
+      "totalSeats":153081,
+      "occupancy":4.01
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -913,29 +913,29 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":133970200.0,
-      "totalTickets":102067,
-      "totalShows":1140,
-      "totalSeats":196454,
-      "occupancy":51.95
+      "totalGross":135024300.0,
+      "totalTickets":102812,
+      "totalShows":1159,
+      "totalSeats":199985,
+      "occupancy":51.41
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":1754250.0,
-      "totalTickets":1878,
-      "totalShows":92,
-      "totalSeats":15152,
-      "occupancy":12.39
+      "totalGross":2024050.0,
+      "totalTickets":2151,
+      "totalShows":97,
+      "totalSeats":15874,
+      "occupancy":13.55
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":17566600.0,
-      "totalTickets":5568,
-      "totalShows":132,
-      "totalSeats":20500,
-      "occupancy":27.16
+      "totalGross":17598500.0,
+      "totalTickets":5599,
+      "totalShows":136,
+      "totalSeats":21008,
+      "occupancy":26.65
     },
     {
       "name":"Mr Bhaarath",
