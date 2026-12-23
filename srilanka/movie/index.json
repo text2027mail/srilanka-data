@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 02:19:35 IST",
+  "last_updated":"2026-12-24 03:19:21 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -355,8 +355,8 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":82015050.0,
-      "totalTickets":59199,
+      "totalGross":82018350.0,
+      "totalTickets":59202,
       "totalShows":1725,
       "totalSeats":304041,
       "occupancy":19.47
@@ -375,9 +375,9 @@
       "slug":"kotu",
       "totalGross":5241600.0,
       "totalTickets":6143,
-      "totalShows":909,
-      "totalSeats":153298,
-      "occupancy":4.01
+      "totalShows":910,
+      "totalSeats":153418,
+      "occupancy":4.0
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":18369700.0,
-      "totalTickets":28460,
-      "totalShows":1126,
-      "totalSeats":228925,
-      "occupancy":12.43
+      "totalGross":18371050.0,
+      "totalTickets":28463,
+      "totalShows":1127,
+      "totalSeats":229317,
+      "occupancy":12.41
     },
     {
       "name":"Hello Kadhal",
@@ -814,20 +814,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":138222600.0,
-      "totalTickets":105059,
-      "totalShows":1195,
-      "totalSeats":205537,
-      "occupancy":51.11
+      "totalGross":138295200.0,
+      "totalTickets":105204,
+      "totalShows":1196,
+      "totalSeats":205712,
+      "occupancy":51.14
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":757100.0,
-      "totalTickets":351,
-      "totalShows":17,
-      "totalSeats":2758,
-      "occupancy":12.73
+      "totalGross":955400.0,
+      "totalTickets":446,
+      "totalShows":18,
+      "totalSeats":2879,
+      "occupancy":15.49
     },
     {
       "name":"Dune: Part Three",
