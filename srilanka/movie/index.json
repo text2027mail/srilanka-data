@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 04:19:48 IST",
+  "last_updated":"2026-12-24 05:19:42 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,10 +13,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195088450.0,
-      "totalTickets":301362,
-      "totalShows":9349,
-      "totalSeats":1835540,
+      "totalGross":195196950.0,
+      "totalTickets":301447,
+      "totalShows":9350,
+      "totalSeats":1835636,
       "occupancy":16.42
     },
     {
@@ -355,11 +355,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":82015050.0,
-      "totalTickets":59199,
-      "totalShows":1725,
-      "totalSeats":304041,
-      "occupancy":19.47
+      "totalGross":82081050.0,
+      "totalTickets":59259,
+      "totalShows":1726,
+      "totalSeats":304175,
+      "occupancy":19.48
     },
     {
       "name":"Scene",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":18373450.0,
-      "totalTickets":28471,
-      "totalShows":1129,
-      "totalSeats":229793,
-      "occupancy":12.39
+      "totalGross":18510800.0,
+      "totalTickets":28750,
+      "totalShows":1139,
+      "totalSeats":231500,
+      "occupancy":12.42
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1389950.0,
-      "totalTickets":2521,
-      "totalShows":333,
-      "totalSeats":73889,
-      "occupancy":3.41
+      "totalGross":1475850.0,
+      "totalTickets":2627,
+      "totalShows":338,
+      "totalSeats":74724,
+      "occupancy":3.52
     },
     {
       "name":"COCO",
@@ -814,20 +814,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":138589850.0,
-      "totalTickets":105499,
-      "totalShows":1200,
-      "totalSeats":206681,
-      "occupancy":51.04
+      "totalGross":140213550.0,
+      "totalTickets":106474,
+      "totalShows":1218,
+      "totalSeats":209144,
+      "occupancy":50.91
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":957400.0,
-      "totalTickets":447,
-      "totalShows":18,
-      "totalSeats":2879,
-      "occupancy":15.53
+      "totalGross":969650.0,
+      "totalTickets":466,
+      "totalShows":19,
+      "totalSeats":3335,
+      "occupancy":13.97
     },
     {
       "name":"Dune: Part Three",
@@ -841,11 +841,11 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":2035050.0,
-      "totalTickets":2173,
-      "totalShows":99,
-      "totalSeats":16260,
-      "occupancy":13.36
+      "totalGross":2055050.0,
+      "totalTickets":2198,
+      "totalShows":100,
+      "totalSeats":16441,
+      "occupancy":13.37
     },
     {
       "name":"Moana 2",
