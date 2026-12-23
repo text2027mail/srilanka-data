@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 00:16:14 IST",
+  "last_updated":"2026-12-24 00:53:13 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -814,11 +814,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":135683900.0,
-      "totalTickets":103154,
-      "totalShows":1167,
-      "totalSeats":201081,
-      "occupancy":51.3
+      "totalGross":135705950.0,
+      "totalTickets":103186,
+      "totalShows":1168,
+      "totalSeats":201468,
+      "occupancy":51.22
     },
     {
       "name":"King",
@@ -828,6 +828,15 @@
       "totalShows":10,
       "totalSeats":1746,
       "occupancy":5.9
+    },
+    {
+      "name":"Dune: Part Three",
+      "slug":"dune-part-three",
+      "totalGross":17913900.0,
+      "totalTickets":5682,
+      "totalShows":137,
+      "totalSeats":21313,
+      "occupancy":26.66
     },
     {
       "name":"Moana 2",
@@ -936,15 +945,6 @@
       "totalShows":97,
       "totalSeats":15874,
       "occupancy":13.55
-    },
-    {
-      "name":"Dune: Part Three",
-      "slug":"dune-part-three",
-      "totalGross":17598500.0,
-      "totalTickets":5599,
-      "totalShows":136,
-      "totalSeats":21008,
-      "occupancy":26.65
     },
     {
       "name":"Mr Bhaarath",
