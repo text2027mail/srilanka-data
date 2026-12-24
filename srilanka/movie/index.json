@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 04:50:08 IST",
+  "last_updated":"2026-12-25 05:19:20 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195652750.0,
-      "totalTickets":302222,
+      "totalGross":195654850.0,
+      "totalTickets":302229,
       "totalShows":9370,
       "totalSeats":1839317,
       "occupancy":16.43
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5299700.0,
-      "totalTickets":6249,
-      "totalShows":915,
-      "totalSeats":154299,
-      "occupancy":4.05
+      "totalGross":5315900.0,
+      "totalTickets":6267,
+      "totalShows":916,
+      "totalSeats":154404,
+      "occupancy":4.06
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1632500.0,
-      "totalTickets":3064,
-      "totalShows":354,
-      "totalSeats":78810,
-      "occupancy":3.89
+      "totalGross":1684700.0,
+      "totalTickets":3122,
+      "totalShows":356,
+      "totalSeats":79100,
+      "occupancy":3.95
     },
     {
       "name":"COCO",
@@ -814,11 +814,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":151517650.0,
-      "totalTickets":114895,
-      "totalShows":1346,
-      "totalSeats":231094,
-      "occupancy":49.72
+      "totalGross":151712850.0,
+      "totalTickets":115015,
+      "totalShows":1351,
+      "totalSeats":231829,
+      "occupancy":49.61
     },
     {
       "name":"King",
@@ -859,11 +859,11 @@
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":46550.0,
-      "totalTickets":41,
-      "totalShows":14,
-      "totalSeats":2998,
-      "occupancy":1.37
+      "totalGross":60150.0,
+      "totalTickets":58,
+      "totalShows":15,
+      "totalSeats":3291,
+      "occupancy":1.76
     },
     {
       "name":"Naza",
@@ -994,11 +994,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":674900.0,
-      "totalTickets":592,
-      "totalShows":15,
-      "totalSeats":2591,
-      "occupancy":22.85
+      "totalGross":694800.0,
+      "totalTickets":609,
+      "totalShows":16,
+      "totalSeats":2724,
+      "occupancy":22.36
     },
     {
       "name":"Irandu Vaanam",
