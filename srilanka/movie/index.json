@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 11:09:53 IST",
+  "last_updated":"2026-12-24 12:08:31 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,10 +13,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195237100.0,
-      "totalTickets":301528,
-      "totalShows":9359,
-      "totalSeats":1837662,
+      "totalGross":195300450.0,
+      "totalTickets":301608,
+      "totalShows":9362,
+      "totalSeats":1838015,
       "occupancy":16.41
     },
     {
@@ -355,11 +355,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":82263350.0,
-      "totalTickets":59401,
+      "totalGross":82287950.0,
+      "totalTickets":59419,
       "totalShows":1727,
       "totalSeats":304319,
-      "occupancy":19.52
+      "occupancy":19.53
     },
     {
       "name":"Scene",
@@ -374,7 +374,7 @@
       "name":"Kotu",
       "slug":"kotu",
       "totalGross":5265000.0,
-      "totalTickets":6195,
+      "totalTickets":6193,
       "totalShows":914,
       "totalSeats":154059,
       "occupancy":4.02
@@ -454,11 +454,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":3978900.0,
-      "totalTickets":1907,
+      "totalGross":3980800.0,
+      "totalTickets":1908,
       "totalShows":58,
       "totalSeats":6160,
-      "occupancy":30.96
+      "occupancy":30.97
     },
     {
       "name":"John Doe",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":19229600.0,
-      "totalTickets":29695,
-      "totalShows":1174,
-      "totalSeats":238391,
-      "occupancy":12.46
+      "totalGross":19360700.0,
+      "totalTickets":29941,
+      "totalShows":1178,
+      "totalSeats":238954,
+      "occupancy":12.53
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1523250.0,
-      "totalTickets":2754,
-      "totalShows":346,
-      "totalSeats":76824,
-      "occupancy":3.58
+      "totalGross":1555950.0,
+      "totalTickets":2839,
+      "totalShows":349,
+      "totalSeats":77506,
+      "occupancy":3.66
     },
     {
       "name":"COCO",
@@ -814,56 +814,56 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":145292550.0,
-      "totalTickets":110161,
-      "totalShows":1265,
-      "totalSeats":217895,
-      "occupancy":50.56
+      "totalGross":146000250.0,
+      "totalTickets":110645,
+      "totalShows":1275,
+      "totalSeats":219878,
+      "occupancy":50.32
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":2075850.0,
-      "totalTickets":1003,
-      "totalShows":33,
-      "totalSeats":5562,
-      "occupancy":18.03
+      "totalGross":2244550.0,
+      "totalTickets":1130,
+      "totalShows":37,
+      "totalSeats":6095,
+      "occupancy":18.54
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":19493000.0,
-      "totalTickets":6190,
-      "totalShows":146,
-      "totalSeats":22820,
-      "occupancy":27.13
+      "totalGross":19658900.0,
+      "totalTickets":6265,
+      "totalShows":147,
+      "totalSeats":22945,
+      "occupancy":27.3
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":2067150.0,
-      "totalTickets":2215,
-      "totalShows":100,
-      "totalSeats":16441,
-      "occupancy":13.47
+      "totalGross":2078350.0,
+      "totalTickets":2229,
+      "totalShows":101,
+      "totalSeats":16619,
+      "occupancy":13.41
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":72950.0,
-      "totalTickets":62,
+      "totalGross":84350.0,
+      "totalTickets":71,
       "totalShows":5,
       "totalSeats":599,
-      "occupancy":10.35
+      "occupancy":11.85
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":0.0,
-      "totalTickets":0,
-      "totalShows":2,
-      "totalSeats":390,
-      "occupancy":0.0
+      "totalGross":5900.0,
+      "totalTickets":4,
+      "totalShows":6,
+      "totalSeats":1253,
+      "occupancy":0.32
     },
     {
       "name":"Naza",
@@ -877,11 +877,11 @@
     {
       "name":"Mr Bhaarath",
       "slug":"mr-bhaarath",
-      "totalGross":236950.0,
-      "totalTickets":259,
+      "totalGross":238550.0,
+      "totalTickets":261,
       "totalShows":56,
       "totalSeats":9418,
-      "occupancy":2.75
+      "occupancy":2.77
     },
     {
       "name":"Moana 2",
