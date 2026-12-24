@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 00:16:45 IST",
+  "last_updated":"2026-12-25 01:19:24 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195412650.0,
-      "totalTickets":301885,
-      "totalShows":9362,
-      "totalSeats":1838015,
-      "occupancy":16.42
+      "totalGross":195511450.0,
+      "totalTickets":301961,
+      "totalShows":9363,
+      "totalSeats":1838126,
+      "occupancy":16.43
     },
     {
       "name":"Ahasa Tharam",
@@ -814,20 +814,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":149633350.0,
-      "totalTickets":113446,
-      "totalShows":1309,
-      "totalSeats":224867,
-      "occupancy":50.45
+      "totalGross":150034550.0,
+      "totalTickets":113712,
+      "totalShows":1316,
+      "totalSeats":226099,
+      "occupancy":50.29
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":4205550.0,
-      "totalTickets":2371,
-      "totalShows":50,
-      "totalSeats":8753,
-      "occupancy":27.09
+      "totalGross":4206750.0,
+      "totalTickets":2375,
+      "totalShows":51,
+      "totalSeats":9017,
+      "occupancy":26.34
     },
     {
       "name":"Dune: Part Three",
@@ -994,11 +994,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":54100.0,
-      "totalTickets":35,
-      "totalShows":2,
-      "totalSeats":277,
-      "occupancy":12.64
+      "totalGross":70200.0,
+      "totalTickets":58,
+      "totalShows":3,
+      "totalSeats":664,
+      "occupancy":8.73
     },
     {
       "name":"Linkin Park: Unshatter",
