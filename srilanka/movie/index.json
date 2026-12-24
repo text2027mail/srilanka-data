@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 23:18:56 IST",
+  "last_updated":"2026-12-25 00:16:45 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -814,11 +814,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":149562800.0,
-      "totalTickets":113408,
-      "totalShows":1303,
-      "totalSeats":224082,
-      "occupancy":50.61
+      "totalGross":149633350.0,
+      "totalTickets":113446,
+      "totalShows":1309,
+      "totalSeats":224867,
+      "occupancy":50.45
     },
     {
       "name":"King",
@@ -859,11 +859,11 @@
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":37250.0,
-      "totalTickets":22,
-      "totalShows":10,
-      "totalSeats":2147,
-      "occupancy":1.02
+      "totalGross":39250.0,
+      "totalTickets":26,
+      "totalShows":11,
+      "totalSeats":2426,
+      "occupancy":1.07
     },
     {
       "name":"Naza",
@@ -990,6 +990,15 @@
       "totalShows":178,
       "totalSeats":28692,
       "occupancy":5.23
+    },
+    {
+      "name":"Jumanji: Open World",
+      "slug":"jumanji-open-world",
+      "totalGross":54100.0,
+      "totalTickets":35,
+      "totalShows":2,
+      "totalSeats":277,
+      "occupancy":12.64
     },
     {
       "name":"Linkin Park: Unshatter",
