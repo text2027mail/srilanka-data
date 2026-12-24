@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 18:08:59 IST",
+  "last_updated":"2026-12-24 19:09:07 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -193,17 +193,17 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":20011900.0,
-      "totalTickets":30996,
+      "totalGross":20019000.0,
+      "totalTickets":31030,
       "totalShows":1182,
       "totalSeats":239885,
-      "occupancy":12.92
+      "occupancy":12.94
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195400650.0,
-      "totalTickets":301870,
+      "totalGross":195412650.0,
+      "totalTickets":301885,
       "totalShows":9362,
       "totalSeats":1838015,
       "occupancy":16.42
@@ -751,29 +751,29 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":149135650.0,
-      "totalTickets":113070,
+      "totalGross":149306800.0,
+      "totalTickets":113203,
       "totalShows":1303,
       "totalSeats":224082,
-      "occupancy":50.46
+      "occupancy":50.52
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":20324200.0,
-      "totalTickets":6481,
+      "totalGross":20352700.0,
+      "totalTickets":6496,
       "totalShows":150,
       "totalSeats":23471,
-      "occupancy":27.61
+      "occupancy":27.68
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":2147150.0,
-      "totalTickets":2310,
-      "totalShows":103,
-      "totalSeats":16827,
-      "occupancy":13.73
+      "totalGross":2176750.0,
+      "totalTickets":2335,
+      "totalShows":104,
+      "totalSeats":16953,
+      "occupancy":13.77
     },
     {
       "name":"Naza",
@@ -1102,29 +1102,29 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":3803700.0,
-      "totalTickets":2114,
+      "totalGross":3943100.0,
+      "totalTickets":2206,
       "totalShows":50,
       "totalSeats":8753,
-      "occupancy":24.15
+      "occupancy":25.2
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":228000.0,
-      "totalTickets":208,
+      "totalGross":253500.0,
+      "totalTickets":232,
       "totalShows":11,
       "totalSeats":1967,
-      "occupancy":10.57
+      "occupancy":11.79
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":26500.0,
-      "totalTickets":17,
+      "totalGross":37250.0,
+      "totalTickets":22,
       "totalShows":10,
       "totalSeats":2147,
-      "occupancy":0.79
+      "occupancy":1.02
     },
     {
       "name":"Bambaru Avith",
