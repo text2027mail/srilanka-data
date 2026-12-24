@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 02:20:03 IST",
+  "last_updated":"2026-12-25 03:20:07 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195624750.0,
-      "totalTickets":302147,
+      "totalGross":195627350.0,
+      "totalTickets":302149,
       "totalShows":9368,
       "totalSeats":1838899,
       "occupancy":16.43
@@ -625,11 +625,11 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":7655600.0,
-      "totalTickets":4126,
-      "totalShows":235,
-      "totalSeats":33139,
-      "occupancy":12.45
+      "totalGross":7682900.0,
+      "totalTickets":4147,
+      "totalShows":236,
+      "totalSeats":33260,
+      "occupancy":12.47
     },
     {
       "name":"Godzilla Minus Zero",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":20099050.0,
-      "totalTickets":31162,
-      "totalShows":1195,
-      "totalSeats":242843,
-      "occupancy":12.83
+      "totalGross":20115800.0,
+      "totalTickets":31211,
+      "totalShows":1198,
+      "totalSeats":243558,
+      "occupancy":12.81
     },
     {
       "name":"Hello Kadhal",
@@ -814,11 +814,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":150430450.0,
-      "totalTickets":114062,
-      "totalShows":1329,
-      "totalSeats":228278,
-      "occupancy":49.97
+      "totalGross":150564350.0,
+      "totalTickets":114163,
+      "totalShows":1331,
+      "totalSeats":228697,
+      "occupancy":49.92
     },
     {
       "name":"King",
@@ -994,11 +994,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":144400.0,
-      "totalTickets":106,
-      "totalShows":6,
-      "totalSeats":1110,
-      "occupancy":9.55
+      "totalGross":229900.0,
+      "totalTickets":187,
+      "totalShows":8,
+      "totalSeats":1649,
+      "occupancy":11.34
     },
     {
       "name":"Irandu Vaanam",
