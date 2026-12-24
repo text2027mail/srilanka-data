@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-24 12:08:31 IST",
+  "last_updated":"2026-12-24 13:09:05 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195300450.0,
-      "totalTickets":301608,
+      "totalGross":195319450.0,
+      "totalTickets":301654,
       "totalShows":9362,
       "totalSeats":1838015,
       "occupancy":16.41
@@ -355,8 +355,8 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":82287950.0,
-      "totalTickets":59419,
+      "totalGross":82292450.0,
+      "totalTickets":59422,
       "totalShows":1727,
       "totalSeats":304319,
       "occupancy":19.53
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5265000.0,
-      "totalTickets":6193,
+      "totalGross":5270400.0,
+      "totalTickets":6215,
       "totalShows":914,
       "totalSeats":154059,
-      "occupancy":4.02
+      "occupancy":4.03
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":19360700.0,
-      "totalTickets":29941,
-      "totalShows":1178,
-      "totalSeats":238954,
-      "occupancy":12.53
+      "totalGross":19565450.0,
+      "totalTickets":30179,
+      "totalShows":1182,
+      "totalSeats":239885,
+      "occupancy":12.58
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1555950.0,
-      "totalTickets":2839,
+      "totalGross":1583650.0,
+      "totalTickets":2917,
       "totalShows":349,
       "totalSeats":77506,
-      "occupancy":3.66
+      "occupancy":3.76
     },
     {
       "name":"COCO",
@@ -814,56 +814,56 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":146000250.0,
-      "totalTickets":110645,
-      "totalShows":1275,
-      "totalSeats":219878,
-      "occupancy":50.32
+      "totalGross":146709750.0,
+      "totalTickets":111283,
+      "totalShows":1281,
+      "totalSeats":220732,
+      "occupancy":50.42
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":2244550.0,
-      "totalTickets":1130,
-      "totalShows":37,
-      "totalSeats":6095,
-      "occupancy":18.54
+      "totalGross":2819250.0,
+      "totalTickets":1482,
+      "totalShows":39,
+      "totalSeats":6366,
+      "occupancy":23.28
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":19658900.0,
-      "totalTickets":6265,
-      "totalShows":147,
-      "totalSeats":22945,
-      "occupancy":27.3
+      "totalGross":20090300.0,
+      "totalTickets":6378,
+      "totalShows":148,
+      "totalSeats":23250,
+      "occupancy":27.43
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":2078350.0,
-      "totalTickets":2229,
+      "totalGross":2101150.0,
+      "totalTickets":2260,
       "totalShows":101,
       "totalSeats":16619,
-      "occupancy":13.41
+      "occupancy":13.6
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":84350.0,
-      "totalTickets":71,
-      "totalShows":5,
-      "totalSeats":599,
-      "occupancy":11.85
+      "totalGross":92350.0,
+      "totalTickets":81,
+      "totalShows":6,
+      "totalSeats":902,
+      "occupancy":8.98
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":5900.0,
-      "totalTickets":4,
+      "totalGross":7700.0,
+      "totalTickets":7,
       "totalShows":6,
       "totalSeats":1253,
-      "occupancy":0.32
+      "occupancy":0.56
     },
     {
       "name":"Naza",
@@ -882,6 +882,15 @@
       "totalShows":56,
       "totalSeats":9418,
       "occupancy":2.77
+    },
+    {
+      "name":"Zero A.D: The Birth Of Christ",
+      "slug":"zero-ad-the-birth-of-christ",
+      "totalGross":229000.0,
+      "totalTickets":141,
+      "totalShows":34,
+      "totalSeats":3501,
+      "occupancy":4.03
     },
     {
       "name":"Moana 2",
@@ -1080,15 +1089,6 @@
       "totalShows":71,
       "totalSeats":12231,
       "occupancy":1.23
-    },
-    {
-      "name":"Zero A.D: The Birth Of Christ",
-      "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":227200.0,
-      "totalTickets":140,
-      "totalShows":33,
-      "totalSeats":3475,
-      "occupancy":4.03
     },
     {
       "name":"Arivu",
