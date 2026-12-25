@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 05:19:20 IST",
+  "last_updated":"2026-12-25 06:09:04 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,10 +13,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":195654850.0,
-      "totalTickets":302229,
-      "totalShows":9370,
-      "totalSeats":1839317,
+      "totalGross":195656350.0,
+      "totalTickets":302235,
+      "totalShows":9372,
+      "totalSeats":1839949,
       "occupancy":16.43
     },
     {
@@ -688,11 +688,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":20308050.0,
-      "totalTickets":31457,
-      "totalShows":1210,
-      "totalSeats":245944,
-      "occupancy":12.79
+      "totalGross":20309250.0,
+      "totalTickets":31459,
+      "totalShows":1213,
+      "totalSeats":246433,
+      "occupancy":12.77
     },
     {
       "name":"Hello Kadhal",
@@ -724,11 +724,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":1684700.0,
-      "totalTickets":3122,
-      "totalShows":356,
-      "totalSeats":79100,
-      "occupancy":3.95
+      "totalGross":1705100.0,
+      "totalTickets":3173,
+      "totalShows":357,
+      "totalSeats":79314,
+      "occupancy":4.0
     },
     {
       "name":"COCO",
@@ -814,26 +814,26 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":151712850.0,
-      "totalTickets":115015,
-      "totalShows":1351,
-      "totalSeats":231829,
-      "occupancy":49.61
+      "totalGross":151816750.0,
+      "totalTickets":115092,
+      "totalShows":1354,
+      "totalSeats":232594,
+      "occupancy":49.48
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":4429400.0,
-      "totalTickets":2502,
-      "totalShows":57,
-      "totalSeats":10150,
-      "occupancy":24.65
+      "totalGross":4551200.0,
+      "totalTickets":2531,
+      "totalShows":59,
+      "totalSeats":10443,
+      "occupancy":24.24
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":20769900.0,
-      "totalTickets":6633,
+      "totalGross":20773300.0,
+      "totalTickets":6635,
       "totalShows":154,
       "totalSeats":24291,
       "occupancy":27.31
@@ -994,20 +994,20 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":694800.0,
-      "totalTickets":609,
-      "totalShows":16,
-      "totalSeats":2724,
-      "occupancy":22.36
+      "totalGross":716200.0,
+      "totalTickets":619,
+      "totalShows":17,
+      "totalSeats":2950,
+      "occupancy":20.98
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":87200.0,
-      "totalTickets":109,
-      "totalShows":1,
-      "totalSeats":181,
-      "occupancy":60.22
+      "totalGross":88000.0,
+      "totalTickets":110,
+      "totalShows":2,
+      "totalSeats":278,
+      "occupancy":39.57
     },
     {
       "name":"Linkin Park: Unshatter",
