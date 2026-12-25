@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 09:31:27 IST",
+  "last_updated":"2026-12-25 14:31:18 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,11 +31,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":97226000.0,
-      "totalTickets":138006,
-      "totalShows":9943,
-      "totalSeats":1953651,
-      "occupancy":7.06
+      "totalGross":97262350.0,
+      "totalTickets":138092,
+      "totalShows":9944,
+      "totalSeats":1953744,
+      "occupancy":7.07
     },
     {
       "name":"Jailer 2",
@@ -364,11 +364,11 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":44759500.0,
-      "totalTickets":28411,
+      "totalGross":44801500.0,
+      "totalTickets":28439,
       "totalShows":2103,
       "totalSeats":368367,
-      "occupancy":7.71
+      "occupancy":7.72
     },
     {
       "name":"Kotu",
@@ -427,11 +427,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":3146000.0,
-      "totalTickets":1516,
+      "totalGross":3153600.0,
+      "totalTickets":1520,
       "totalShows":66,
       "totalSeats":7081,
-      "occupancy":21.41
+      "occupancy":21.47
     },
     {
       "name":"Teardrop Nation: Episode 1 and 2",
@@ -625,8 +625,8 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5705100.0,
-      "totalTickets":2986,
+      "totalGross":5707900.0,
+      "totalTickets":2988,
       "totalShows":304,
       "totalSeats":42132,
       "occupancy":7.09
@@ -688,19 +688,19 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":9274950.0,
-      "totalTickets":12951,
-      "totalShows":1546,
-      "totalSeats":317163,
-      "occupancy":4.08
+      "totalGross":9423850.0,
+      "totalTickets":13158,
+      "totalShows":1548,
+      "totalSeats":317449,
+      "occupancy":4.14
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":562000.0,
-      "totalTickets":968,
-      "totalShows":423,
-      "totalSeats":91173,
+      "totalGross":561200.0,
+      "totalTickets":966,
+      "totalShows":425,
+      "totalSeats":91483,
       "occupancy":1.06
     },
     {
@@ -814,29 +814,29 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":134777650.0,
-      "totalTickets":96815,
-      "totalShows":1566,
-      "totalSeats":270124,
-      "occupancy":35.84
+      "totalGross":135414200.0,
+      "totalTickets":97271,
+      "totalShows":1568,
+      "totalSeats":270396,
+      "occupancy":35.97
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":5952900.0,
-      "totalTickets":2956,
-      "totalShows":141,
-      "totalSeats":24952,
-      "occupancy":11.85
+      "totalGross":6541300.0,
+      "totalTickets":3349,
+      "totalShows":144,
+      "totalSeats":25489,
+      "occupancy":13.14
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":195850.0,
-      "totalTickets":206,
-      "totalShows":35,
-      "totalSeats":5530,
-      "occupancy":3.73
+      "totalGross":205850.0,
+      "totalTickets":219,
+      "totalShows":36,
+      "totalSeats":5623,
+      "occupancy":3.89
     },
     {
       "name":"Naza",
@@ -859,38 +859,38 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":19467850.0,
-      "totalTickets":5774,
+      "totalGross":19568250.0,
+      "totalTickets":5804,
       "totalShows":174,
       "totalSeats":28432,
-      "occupancy":20.31
+      "occupancy":20.41
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":429400.0,
-      "totalTickets":503,
+      "totalGross":444200.0,
+      "totalTickets":517,
       "totalShows":115,
       "totalSeats":18272,
-      "occupancy":2.75
+      "occupancy":2.83
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":162000.0,
-      "totalTickets":191,
+      "totalGross":321550.0,
+      "totalTickets":522,
       "totalShows":26,
       "totalSeats":3762,
-      "occupancy":5.08
+      "occupancy":13.88
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":45600.0,
-      "totalTickets":55,
+      "totalGross":52200.0,
+      "totalTickets":64,
       "totalShows":30,
       "totalSeats":6074,
-      "occupancy":0.91
+      "occupancy":1.05
     },
     {
       "name":"Michael",
@@ -994,11 +994,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":2648150.0,
-      "totalTickets":1749,
-      "totalShows":64,
-      "totalSeats":9556,
-      "occupancy":18.3
+      "totalGross":3048300.0,
+      "totalTickets":2073,
+      "totalShows":65,
+      "totalSeats":9696,
+      "occupancy":21.38
     },
     {
       "name":"Makkal Kaavalan",
