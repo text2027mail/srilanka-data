@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-25 21:08:54 IST",
+  "last_updated":"2026-12-25 21:33:44 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -814,20 +814,20 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":158291250.0,
-      "totalTickets":120109,
+      "totalGross":158333950.0,
+      "totalTickets":120133,
       "totalShows":1413,
       "totalSeats":243677,
-      "occupancy":49.29
+      "occupancy":49.3
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":8545050.0,
-      "totalTickets":5070,
+      "totalGross":8578550.0,
+      "totalTickets":5114,
       "totalShows":95,
       "totalSeats":16669,
-      "occupancy":30.42
+      "occupancy":30.68
     },
     {
       "name":"Dune: Part Three",
@@ -841,29 +841,29 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":2751550.0,
-      "totalTickets":2916,
+      "totalGross":2763950.0,
+      "totalTickets":2927,
       "totalShows":111,
       "totalSeats":17815,
-      "occupancy":16.37
+      "occupancy":16.43
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":777550.0,
-      "totalTickets":870,
+      "totalGross":787000.0,
+      "totalTickets":884,
       "totalShows":27,
       "totalSeats":4394,
-      "occupancy":19.8
+      "occupancy":20.12
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":197150.0,
-      "totalTickets":220,
+      "totalGross":204150.0,
+      "totalTickets":225,
       "totalShows":22,
       "totalSeats":4767,
-      "occupancy":4.62
+      "occupancy":4.72
     },
     {
       "name":"Naza",
@@ -1003,11 +1003,11 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":1008800.0,
-      "totalTickets":1171,
+      "totalGross":1020800.0,
+      "totalTickets":1182,
       "totalShows":12,
       "totalSeats":1703,
-      "occupancy":68.76
+      "occupancy":69.41
     },
     {
       "name":"Linkin Park: Unshatter",
