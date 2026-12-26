@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-27 02:16:23 IST",
+  "last_updated":"2026-12-27 03:19:13 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -375,9 +375,9 @@
       "slug":"kotu",
       "totalGross":5432000.0,
       "totalTickets":6396,
-      "totalShows":919,
-      "totalSeats":154943,
-      "occupancy":4.13
+      "totalShows":920,
+      "totalSeats":155063,
+      "occupancy":4.12
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -661,19 +661,19 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":7265600.0,
-      "totalTickets":4863,
-      "totalShows":76,
-      "totalSeats":11633,
-      "occupancy":41.8
+      "totalGross":7297800.0,
+      "totalTickets":4909,
+      "totalShows":77,
+      "totalSeats":12022,
+      "occupancy":40.83
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":169949800.0,
-      "totalTickets":128691,
+      "totalGross":169952050.0,
+      "totalTickets":128696,
       "totalShows":1551,
-      "totalSeats":267129,
+      "totalSeats":267131,
       "occupancy":48.18
     },
     {
@@ -688,11 +688,11 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":13284500.0,
-      "totalTickets":7826,
-      "totalShows":147,
-      "totalSeats":25551,
-      "occupancy":30.63
+      "totalGross":13293800.0,
+      "totalTickets":7837,
+      "totalShows":148,
+      "totalSeats":25830,
+      "occupancy":30.34
     },
     {
       "name":"Dune: Part Three",
@@ -706,11 +706,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":24263600.0,
-      "totalTickets":38463,
+      "totalGross":24267000.0,
+      "totalTickets":38467,
       "totalShows":1335,
       "totalSeats":271174,
-      "occupancy":14.18
+      "occupancy":14.19
     },
     {
       "name":"Maya Bonchi",
