@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-26 23:19:25 IST",
+  "last_updated":"2026-12-27 00:16:24 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -659,6 +659,33 @@
       "occupancy":1.22
     },
     {
+      "name":"Jumanji: Open World",
+      "slug":"jumanji-open-world",
+      "totalGross":7175150.0,
+      "totalTickets":4801,
+      "totalShows":71,
+      "totalSeats":10630,
+      "occupancy":45.16
+    },
+    {
+      "name":"Avengers: Doomsday",
+      "slug":"avengers-doomsday",
+      "totalGross":168600600.0,
+      "totalTickets":127712,
+      "totalShows":1528,
+      "totalSeats":263571,
+      "occupancy":48.45
+    },
+    {
+      "name":"Love Bite",
+      "slug":"love-bite",
+      "totalGross":3179050.0,
+      "totalTickets":3358,
+      "totalShows":119,
+      "totalSeats":18956,
+      "occupancy":17.71
+    },
+    {
       "name":"Baththa",
       "slug":"baththa",
       "totalGross":2218100.0,
@@ -812,15 +839,6 @@
       "occupancy":15.25
     },
     {
-      "name":"Avengers: Doomsday",
-      "slug":"avengers-doomsday",
-      "totalGross":168581000.0,
-      "totalTickets":127702,
-      "totalShows":1523,
-      "totalSeats":262932,
-      "occupancy":48.57
-    },
-    {
       "name":"King",
       "slug":"king",
       "totalGross":12946500.0,
@@ -837,15 +855,6 @@
       "totalShows":169,
       "totalSeats":27478,
       "occupancy":28.08
-    },
-    {
-      "name":"Love Bite",
-      "slug":"love-bite",
-      "totalGross":3176550.0,
-      "totalTickets":3353,
-      "totalShows":118,
-      "totalSeats":18677,
-      "occupancy":17.95
     },
     {
       "name":"Moonwalk",
@@ -990,15 +999,6 @@
       "totalShows":178,
       "totalSeats":28692,
       "occupancy":5.23
-    },
-    {
-      "name":"Jumanji: Open World",
-      "slug":"jumanji-open-world",
-      "totalGross":7139800.0,
-      "totalTickets":4773,
-      "totalShows":68,
-      "totalSeats":10207,
-      "occupancy":46.76
     },
     {
       "name":"Irandu Vaanam",
