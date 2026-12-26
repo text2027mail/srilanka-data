@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-27 00:16:24 IST",
+  "last_updated":"2026-12-27 01:16:12 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,10 +13,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":196681200.0,
-      "totalTickets":304555,
-      "totalShows":9404,
-      "totalSeats":1845809,
+      "totalGross":196824000.0,
+      "totalTickets":304657,
+      "totalShows":9405,
+      "totalSeats":1845920,
       "occupancy":16.5
     },
     {
@@ -661,20 +661,20 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":7175150.0,
-      "totalTickets":4801,
-      "totalShows":71,
-      "totalSeats":10630,
-      "occupancy":45.16
+      "totalGross":7234850.0,
+      "totalTickets":4838,
+      "totalShows":73,
+      "totalSeats":11215,
+      "occupancy":43.14
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":168600600.0,
-      "totalTickets":127712,
-      "totalShows":1528,
-      "totalSeats":263571,
-      "occupancy":48.45
+      "totalGross":169165400.0,
+      "totalTickets":128034,
+      "totalShows":1535,
+      "totalSeats":264803,
+      "occupancy":48.35
     },
     {
       "name":"Love Bite",
@@ -684,6 +684,24 @@
       "totalShows":119,
       "totalSeats":18956,
       "occupancy":17.71
+    },
+    {
+      "name":"King",
+      "slug":"king",
+      "totalGross":12948900.0,
+      "totalTickets":7675,
+      "totalShows":143,
+      "totalSeats":24848,
+      "occupancy":30.89
+    },
+    {
+      "name":"Dune: Part Three",
+      "slug":"dune-part-three",
+      "totalGross":24412400.0,
+      "totalTickets":7761,
+      "totalShows":170,
+      "totalSeats":27783,
+      "occupancy":27.93
     },
     {
       "name":"Baththa",
@@ -837,24 +855,6 @@
       "totalShows":38,
       "totalSeats":3692,
       "occupancy":15.25
-    },
-    {
-      "name":"King",
-      "slug":"king",
-      "totalGross":12946500.0,
-      "totalTickets":7667,
-      "totalShows":142,
-      "totalSeats":24584,
-      "occupancy":31.19
-    },
-    {
-      "name":"Dune: Part Three",
-      "slug":"dune-part-three",
-      "totalGross":24241400.0,
-      "totalTickets":7716,
-      "totalShows":169,
-      "totalSeats":27478,
-      "occupancy":28.08
     },
     {
       "name":"Moonwalk",
