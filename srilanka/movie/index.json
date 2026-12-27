@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-27 12:09:20 IST",
+  "last_updated":"2026-12-27 13:08:28 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,11 +13,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":197237300.0,
-      "totalTickets":305633,
-      "totalShows":9425,
-      "totalSeats":1849606,
-      "occupancy":16.52
+      "totalGross":197269150.0,
+      "totalTickets":305717,
+      "totalShows":9426,
+      "totalSeats":1849726,
+      "occupancy":16.53
     },
     {
       "name":"Ahasa Tharam",
@@ -373,8 +373,8 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5524700.0,
-      "totalTickets":6499,
+      "totalGross":5526500.0,
+      "totalTickets":6501,
       "totalShows":922,
       "totalSeats":155385,
       "occupancy":4.18
@@ -661,92 +661,92 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":9678900.0,
-      "totalTickets":6461,
-      "totalShows":96,
-      "totalSeats":14705,
-      "occupancy":43.94
+      "totalGross":9988400.0,
+      "totalTickets":6664,
+      "totalShows":98,
+      "totalSeats":14937,
+      "occupancy":44.61
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":175038300.0,
-      "totalTickets":132382,
-      "totalShows":1608,
-      "totalSeats":277398,
-      "occupancy":47.72
+      "totalGross":175560900.0,
+      "totalTickets":132765,
+      "totalShows":1613,
+      "totalSeats":278331,
+      "occupancy":47.7
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":3397650.0,
-      "totalTickets":3602,
+      "totalGross":3416650.0,
+      "totalTickets":3619,
       "totalShows":125,
       "totalSeats":19675,
-      "occupancy":18.31
+      "occupancy":18.39
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":15123400.0,
-      "totalTickets":8783,
-      "totalShows":172,
-      "totalSeats":29497,
-      "occupancy":29.78
+      "totalGross":15512750.0,
+      "totalTickets":8950,
+      "totalShows":175,
+      "totalSeats":29867,
+      "occupancy":29.97
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":25773200.0,
-      "totalTickets":8212,
+      "totalGross":25856200.0,
+      "totalTickets":8239,
       "totalShows":178,
       "totalSeats":29223,
-      "occupancy":28.1
+      "occupancy":28.19
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":25523000.0,
-      "totalTickets":40407,
-      "totalShows":1384,
-      "totalSeats":280621,
-      "occupancy":14.4
+      "totalGross":25619800.0,
+      "totalTickets":40614,
+      "totalShows":1386,
+      "totalSeats":281107,
+      "occupancy":14.45
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":2521700.0,
-      "totalTickets":5039,
+      "totalGross":2537450.0,
+      "totalTickets":5080,
       "totalShows":410,
       "totalSeats":91879,
-      "occupancy":5.48
+      "occupancy":5.53
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":4224550.0,
-      "totalTickets":5125,
-      "totalShows":42,
-      "totalSeats":7120,
-      "occupancy":71.98
+      "totalGross":4406550.0,
+      "totalTickets":5337,
+      "totalShows":43,
+      "totalSeats":7269,
+      "occupancy":73.42
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":437550.0,
-      "totalTickets":521,
+      "totalGross":462350.0,
+      "totalTickets":557,
       "totalShows":43,
       "totalSeats":9314,
-      "occupancy":5.59
+      "occupancy":5.98
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":1155850.0,
-      "totalTickets":1307,
+      "totalGross":1174250.0,
+      "totalTickets":1324,
       "totalShows":49,
       "totalSeats":7700,
-      "occupancy":16.97
+      "occupancy":17.19
     },
     {
       "name":"Naza",
