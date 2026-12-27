@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-27 05:41:20 IST",
+  "last_updated":"2026-12-27 06:09:04 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -193,11 +193,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":24551700.0,
-      "totalTickets":38908,
-      "totalShows":1350,
-      "totalSeats":274006,
-      "occupancy":14.2
+      "totalGross":24552300.0,
+      "totalTickets":38910,
+      "totalShows":1351,
+      "totalSeats":274182,
+      "occupancy":14.19
     },
     {
       "name":"Eda Ra",
@@ -211,11 +211,11 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":2401000.0,
-      "totalTickets":4738,
-      "totalShows":399,
-      "totalSeats":88892,
-      "occupancy":5.33
+      "totalGross":2416600.0,
+      "totalTickets":4777,
+      "totalShows":400,
+      "totalSeats":89106,
+      "occupancy":5.36
     },
     {
       "name":"Train",
@@ -751,11 +751,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":171604100.0,
-      "totalTickets":129743,
-      "totalShows":1571,
-      "totalSeats":270320,
-      "occupancy":48.0
+      "totalGross":171682000.0,
+      "totalTickets":129854,
+      "totalShows":1572,
+      "totalSeats":270707,
+      "occupancy":47.97
     },
     {
       "name":"Dune: Part Three",
@@ -1039,29 +1039,29 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":7960100.0,
-      "totalTickets":5393,
+      "totalGross":7963900.0,
+      "totalTickets":5397,
       "totalShows":87,
       "totalSeats":13442,
-      "occupancy":40.12
+      "occupancy":40.15
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":13361050.0,
-      "totalTickets":7925,
-      "totalShows":151,
-      "totalSeats":26209,
-      "occupancy":30.24
+      "totalGross":13512250.0,
+      "totalTickets":7961,
+      "totalShows":152,
+      "totalSeats":26250,
+      "occupancy":30.33
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":3080550.0,
-      "totalTickets":3740,
+      "totalGross":3083750.0,
+      "totalTickets":3744,
       "totalShows":32,
       "totalSeats":4970,
-      "occupancy":75.25
+      "occupancy":75.33
     },
     {
       "name":"Thagappan",
