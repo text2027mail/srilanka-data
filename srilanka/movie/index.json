@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-28 00:16:08 IST",
+  "last_updated":"2026-12-28 00:41:38 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -661,20 +661,20 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":10717000.0,
-      "totalTickets":7148,
-      "totalShows":103,
-      "totalSeats":15696,
-      "occupancy":45.54
+      "totalGross":10718950.0,
+      "totalTickets":7151,
+      "totalShows":104,
+      "totalSeats":16083,
+      "occupancy":44.46
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":177668250.0,
-      "totalTickets":134400,
-      "totalShows":1627,
-      "totalSeats":280669,
-      "occupancy":47.89
+      "totalGross":177813150.0,
+      "totalTickets":134480,
+      "totalShows":1630,
+      "totalSeats":281105,
+      "occupancy":47.84
     },
     {
       "name":"Love Bite",
