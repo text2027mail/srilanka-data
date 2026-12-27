@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-28 02:16:22 IST",
+  "last_updated":"2026-12-28 03:19:23 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -375,8 +375,8 @@
       "slug":"kotu",
       "totalGross":5530250.0,
       "totalTickets":6516,
-      "totalShows":924,
-      "totalSeats":155758,
+      "totalShows":925,
+      "totalSeats":155878,
       "occupancy":4.18
     },
     {
@@ -661,17 +661,17 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":10920250.0,
-      "totalTickets":7300,
-      "totalShows":109,
-      "totalSeats":16933,
-      "occupancy":43.11
+      "totalGross":10927400.0,
+      "totalTickets":7311,
+      "totalShows":110,
+      "totalSeats":17320,
+      "occupancy":42.21
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":178525300.0,
-      "totalTickets":134990,
+      "totalGross":178527100.0,
+      "totalTickets":134991,
       "totalShows":1648,
       "totalSeats":283838,
       "occupancy":47.56
@@ -688,8 +688,8 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":16839600.0,
-      "totalTickets":9774,
+      "totalGross":16840600.0,
+      "totalTickets":9775,
       "totalShows":191,
       "totalSeats":32633,
       "occupancy":29.95
