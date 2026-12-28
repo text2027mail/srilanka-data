@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-28 14:31:59 IST",
+  "last_updated":"2026-12-28 18:30:55 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,8 +31,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":98212350.0,
-      "totalTickets":139657,
+      "totalGross":98247250.0,
+      "totalTickets":139705,
       "totalShows":10015,
       "totalSeats":1966417,
       "occupancy":7.1
@@ -364,8 +364,8 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":45182500.0,
-      "totalTickets":28693,
+      "totalGross":45187000.0,
+      "totalTickets":28696,
       "totalShows":2106,
       "totalSeats":368799,
       "occupancy":7.78
@@ -373,11 +373,11 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":1981600.0,
-      "totalTickets":2361,
+      "totalGross":1983400.0,
+      "totalTickets":2363,
       "totalShows":1110,
       "totalSeats":186687,
-      "occupancy":1.26
+      "occupancy":1.27
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -625,11 +625,11 @@
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5796300.0,
-      "totalTickets":3054,
+      "totalGross":5803500.0,
+      "totalTickets":3060,
       "totalShows":307,
       "totalSeats":42495,
-      "occupancy":7.19
+      "occupancy":7.2
     },
     {
       "name":"Godzilla Minus Zero",
@@ -661,38 +661,38 @@
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":754850.0,
-      "totalTickets":1359,
+      "totalGross":757450.0,
+      "totalTickets":1367,
       "totalShows":491,
       "totalSeats":107547,
-      "occupancy":1.26
+      "occupancy":1.27
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":11150550.0,
-      "totalTickets":15622,
+      "totalGross":11207650.0,
+      "totalTickets":15702,
       "totalShows":1746,
       "totalSeats":358280,
-      "occupancy":4.36
+      "occupancy":4.38
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":148402450.0,
-      "totalTickets":105921,
+      "totalGross":148844450.0,
+      "totalTickets":106193,
       "totalShows":1870,
       "totalSeats":323804,
-      "occupancy":32.71
+      "occupancy":32.8
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":10955700.0,
-      "totalTickets":5589,
+      "totalGross":11043400.0,
+      "totalTickets":5634,
       "totalShows":280,
       "totalSeats":48375,
-      "occupancy":11.55
+      "occupancy":11.65
     },
     {
       "name":"Thagappan",
@@ -706,11 +706,11 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":648500.0,
-      "totalTickets":744,
+      "totalGross":660500.0,
+      "totalTickets":759,
       "totalShows":137,
       "totalSeats":21705,
-      "occupancy":3.43
+      "occupancy":3.5
     },
     {
       "name":"Moonwalk",
@@ -724,20 +724,20 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":3347400.0,
-      "totalTickets":3847,
-      "totalShows":90,
-      "totalSeats":16010,
-      "occupancy":24.03
+      "totalGross":3655050.0,
+      "totalTickets":4188,
+      "totalShows":92,
+      "totalSeats":16420,
+      "occupancy":25.51
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":8154750.0,
-      "totalTickets":5413,
+      "totalGross":8417000.0,
+      "totalTickets":5585,
       "totalShows":167,
       "totalSeats":25710,
-      "occupancy":21.05
+      "occupancy":21.72
     },
     {
       "name":"Naza",
@@ -760,11 +760,11 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":22873650.0,
-      "totalTickets":6827,
+      "totalGross":22956250.0,
+      "totalTickets":6856,
       "totalShows":201,
       "totalSeats":34267,
-      "occupancy":19.92
+      "occupancy":20.01
     },
     {
       "name":"Baththa",
