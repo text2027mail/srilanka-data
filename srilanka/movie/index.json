@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-29 00:58:38 IST",
+  "last_updated":"2026-12-29 01:16:50 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -670,11 +670,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":184225100.0,
-      "totalTickets":138909,
-      "totalShows":1726,
-      "totalSeats":297833,
-      "occupancy":46.64
+      "totalGross":184334300.0,
+      "totalTickets":138968,
+      "totalShows":1728,
+      "totalSeats":298303,
+      "occupancy":46.59
     },
     {
       "name":"Love Bite",
@@ -688,20 +688,20 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":18903050.0,
-      "totalTickets":10899,
-      "totalShows":224,
-      "totalSeats":37590,
-      "occupancy":28.99
+      "totalGross":18906050.0,
+      "totalTickets":10909,
+      "totalShows":225,
+      "totalSeats":37854,
+      "occupancy":28.82
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":28109350.0,
-      "totalTickets":8943,
-      "totalShows":187,
-      "totalSeats":31374,
-      "occupancy":28.5
+      "totalGross":28200550.0,
+      "totalTickets":8967,
+      "totalShows":188,
+      "totalSeats":31679,
+      "occupancy":28.31
     },
     {
       "name":"Eka Gei Sokari",
