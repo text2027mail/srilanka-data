@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-29 02:16:55 IST",
+  "last_updated":"2026-12-29 03:17:01 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -375,9 +375,9 @@
       "slug":"kotu",
       "totalGross":5606650.0,
       "totalTickets":6607,
-      "totalShows":930,
-      "totalSeats":156749,
-      "occupancy":4.22
+      "totalShows":931,
+      "totalSeats":156869,
+      "occupancy":4.21
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -661,11 +661,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":13724100.0,
-      "totalTickets":9208,
-      "totalShows":142,
-      "totalSeats":22059,
-      "occupancy":41.74
+      "totalGross":13730600.0,
+      "totalTickets":9218,
+      "totalShows":143,
+      "totalSeats":22446,
+      "occupancy":41.07
     },
     {
       "name":"Avengers: Doomsday",
@@ -706,11 +706,11 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":26944100.0,
-      "totalTickets":43076,
-      "totalShows":1470,
-      "totalSeats":298714,
-      "occupancy":14.42
+      "totalGross":26943400.0,
+      "totalTickets":43074,
+      "totalShows":1471,
+      "totalSeats":298847,
+      "occupancy":14.41
     },
     {
       "name":"Maya Bonchi",
