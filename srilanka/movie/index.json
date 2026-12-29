@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 02:16:59 IST",
+  "last_updated":"2026-12-30 03:09:39 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -375,9 +375,9 @@
       "slug":"kotu",
       "totalGross":5665200.0,
       "totalTickets":6682,
-      "totalShows":936,
-      "totalSeats":157740,
-      "occupancy":4.24
+      "totalShows":937,
+      "totalSeats":157860,
+      "occupancy":4.23
     },
     {
       "name":"Ebenezer: A Christmas Carol",
@@ -670,8 +670,8 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":190502750.0,
-      "totalTickets":143177,
+      "totalGross":190498750.0,
+      "totalTickets":143175,
       "totalShows":1835,
       "totalSeats":316683,
       "occupancy":45.21
@@ -708,9 +708,9 @@
       "slug":"eka-gei-sokari",
       "totalGross":27740050.0,
       "totalTickets":44332,
-      "totalShows":1535,
-      "totalSeats":312197,
-      "occupancy":14.2
+      "totalShows":1536,
+      "totalSeats":312330,
+      "occupancy":14.19
     },
     {
       "name":"Maya Bonchi",
@@ -724,11 +724,11 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":10936090.0,
-      "totalTickets":13443,
+      "totalGross":10936990.0,
+      "totalTickets":13445,
       "totalShows":104,
       "totalSeats":19337,
-      "occupancy":69.52
+      "occupancy":69.53
     },
     {
       "name":"Thagappan",
