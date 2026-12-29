@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-29 18:40:17 IST",
+  "last_updated":"2026-12-29 19:08:07 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":198324100.0,
-      "totalTickets":307620,
+      "totalGross":198328900.0,
+      "totalTickets":307628,
       "totalShows":9478,
       "totalSeats":1858854,
       "occupancy":16.55
@@ -670,11 +670,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":189460000.0,
-      "totalTickets":142445,
+      "totalGross":189556000.0,
+      "totalTickets":142525,
       "totalShows":1813,
       "totalSeats":313235,
-      "occupancy":45.48
+      "occupancy":45.5
     },
     {
       "name":"Love Bite",
@@ -688,29 +688,29 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":20586450.0,
-      "totalTickets":11832,
+      "totalGross":20608050.0,
+      "totalTickets":11861,
       "totalShows":259,
       "totalSeats":43054,
-      "occupancy":27.48
+      "occupancy":27.55
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":29670750.0,
-      "totalTickets":9459,
+      "totalGross":29702250.0,
+      "totalTickets":9468,
       "totalShows":195,
       "totalSeats":33220,
-      "occupancy":28.47
+      "occupancy":28.5
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":27677100.0,
-      "totalTickets":44228,
+      "totalGross":27679500.0,
+      "totalTickets":44237,
       "totalShows":1518,
       "totalSeats":308331,
-      "occupancy":14.34
+      "occupancy":14.35
     },
     {
       "name":"Maya Bonchi",
@@ -724,11 +724,11 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":10478630.0,
-      "totalTickets":12829,
+      "totalGross":10518180.0,
+      "totalTickets":12890,
       "totalShows":101,
       "totalSeats":18567,
-      "occupancy":69.1
+      "occupancy":69.42
     },
     {
       "name":"Thagappan",
