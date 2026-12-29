@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 00:16:57 IST",
+  "last_updated":"2026-12-30 01:16:33 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -661,20 +661,20 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":16241850.0,
-      "totalTickets":10913,
-      "totalShows":170,
-      "totalSeats":26041,
-      "occupancy":41.91
+      "totalGross":16318850.0,
+      "totalTickets":10968,
+      "totalShows":172,
+      "totalSeats":26553,
+      "occupancy":41.31
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":189678700.0,
-      "totalTickets":142615,
-      "totalShows":1813,
-      "totalSeats":313235,
-      "occupancy":45.53
+      "totalGross":190043400.0,
+      "totalTickets":142817,
+      "totalShows":1820,
+      "totalSeats":314374,
+      "occupancy":45.43
     },
     {
       "name":"Love Bite",
@@ -688,20 +688,20 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":20835000.0,
-      "totalTickets":11991,
-      "totalShows":259,
-      "totalSeats":43054,
-      "occupancy":27.85
+      "totalGross":20835600.0,
+      "totalTickets":11993,
+      "totalShows":260,
+      "totalSeats":43318,
+      "occupancy":27.69
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":29768750.0,
-      "totalTickets":9487,
-      "totalShows":195,
-      "totalSeats":33220,
-      "occupancy":28.56
+      "totalGross":29920750.0,
+      "totalTickets":9527,
+      "totalShows":196,
+      "totalSeats":33525,
+      "occupancy":28.42
     },
     {
       "name":"Eka Gei Sokari",
