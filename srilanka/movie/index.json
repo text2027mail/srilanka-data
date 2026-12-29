@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-29 21:08:49 IST",
+  "last_updated":"2026-12-29 22:08:33 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -661,38 +661,38 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":16171550.0,
-      "totalTickets":10865,
+      "totalGross":16218050.0,
+      "totalTickets":10896,
       "totalShows":169,
       "totalSeats":25889,
-      "occupancy":41.97
+      "occupancy":42.09
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":189647400.0,
-      "totalTickets":142598,
+      "totalGross":189678700.0,
+      "totalTickets":142615,
       "totalShows":1813,
       "totalSeats":313235,
-      "occupancy":45.52
+      "occupancy":45.53
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":3843050.0,
-      "totalTickets":4008,
+      "totalGross":3859850.0,
+      "totalTickets":4020,
       "totalShows":140,
       "totalSeats":22235,
-      "occupancy":18.03
+      "occupancy":18.08
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":20781800.0,
-      "totalTickets":11962,
+      "totalGross":20835000.0,
+      "totalTickets":11991,
       "totalShows":259,
       "totalSeats":43054,
-      "occupancy":27.78
+      "occupancy":27.85
     },
     {
       "name":"Dune: Part Three",
@@ -724,20 +724,20 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":10631790.0,
-      "totalTickets":13037,
+      "totalGross":10683290.0,
+      "totalTickets":13078,
       "totalShows":102,
       "totalSeats":18854,
-      "occupancy":69.15
+      "occupancy":69.36
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":565050.0,
-      "totalTickets":675,
+      "totalGross":569250.0,
+      "totalTickets":678,
       "totalShows":60,
       "totalSeats":12113,
-      "occupancy":5.57
+      "occupancy":5.6
     },
     {
       "name":"Moonwalk",
