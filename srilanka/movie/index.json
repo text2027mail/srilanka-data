@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-29 20:08:38 IST",
+  "last_updated":"2026-12-29 21:08:49 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -661,47 +661,47 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":16130750.0,
-      "totalTickets":10841,
+      "totalGross":16171550.0,
+      "totalTickets":10865,
       "totalShows":169,
       "totalSeats":25889,
-      "occupancy":41.87
+      "occupancy":41.97
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":189610500.0,
-      "totalTickets":142566,
+      "totalGross":189647400.0,
+      "totalTickets":142598,
       "totalShows":1813,
       "totalSeats":313235,
-      "occupancy":45.51
+      "occupancy":45.52
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":3834650.0,
-      "totalTickets":4002,
+      "totalGross":3843050.0,
+      "totalTickets":4008,
       "totalShows":140,
       "totalSeats":22235,
-      "occupancy":18.0
+      "occupancy":18.03
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":20732650.0,
-      "totalTickets":11921,
+      "totalGross":20781800.0,
+      "totalTickets":11962,
       "totalShows":259,
       "totalSeats":43054,
-      "occupancy":27.69
+      "occupancy":27.78
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":29730250.0,
-      "totalTickets":9476,
+      "totalGross":29768750.0,
+      "totalTickets":9487,
       "totalShows":195,
       "totalSeats":33220,
-      "occupancy":28.52
+      "occupancy":28.56
     },
     {
       "name":"Eka Gei Sokari",
@@ -724,20 +724,20 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":10586600.0,
-      "totalTickets":12981,
+      "totalGross":10631790.0,
+      "totalTickets":13037,
       "totalShows":102,
       "totalSeats":18854,
-      "occupancy":68.85
+      "occupancy":69.15
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":562250.0,
-      "totalTickets":673,
+      "totalGross":565050.0,
+      "totalTickets":675,
       "totalShows":60,
       "totalSeats":12113,
-      "occupancy":5.56
+      "occupancy":5.57
     },
     {
       "name":"Moonwalk",
