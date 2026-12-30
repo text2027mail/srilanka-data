@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 02:54:58 IST",
+  "last_updated":"2026-12-30 09:33:53 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,11 +31,11 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":98558600.0,
-      "totalTickets":140152,
+      "totalGross":98562200.0,
+      "totalTickets":140157,
       "totalShows":10066,
       "totalSeats":1975381,
-      "occupancy":7.09
+      "occupancy":7.1
     },
     {
       "name":"Jailer 2",
@@ -463,8 +463,8 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":11639800.0,
-      "totalTickets":16274,
+      "totalGross":11652700.0,
+      "totalTickets":16289,
       "totalShows":1880,
       "totalSeats":385680,
       "occupancy":4.22
@@ -472,11 +472,11 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":153421700.0,
-      "totalTickets":109095,
+      "totalGross":153464100.0,
+      "totalTickets":109125,
       "totalShows":2057,
       "totalSeats":356467,
-      "occupancy":30.6
+      "occupancy":30.61
     },
     {
       "name":"Maya Bonchi",
@@ -490,17 +490,17 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":6438700.0,
-      "totalTickets":7386,
+      "totalGross":6504700.0,
+      "totalTickets":7465,
       "totalShows":159,
       "totalSeats":30033,
-      "occupancy":24.59
+      "occupancy":24.86
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":12181250.0,
-      "totalTickets":6159,
+      "totalGross":12186050.0,
+      "totalTickets":6161,
       "totalShows":346,
       "totalSeats":57692,
       "occupancy":10.68
@@ -517,11 +517,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":10845100.0,
-      "totalTickets":7228,
+      "totalGross":10848500.0,
+      "totalTickets":7230,
       "totalShows":232,
       "totalSeats":35494,
-      "occupancy":20.36
+      "occupancy":20.37
     },
     {
       "name":"Love Bite",
@@ -562,11 +562,11 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":24467850.0,
-      "totalTickets":7338,
+      "totalGross":24489150.0,
+      "totalTickets":7347,
       "totalShows":217,
       "totalSeats":37959,
-      "occupancy":19.33
+      "occupancy":19.36
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
