@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-31 02:18:33 IST",
+  "last_updated":"2026-12-31 03:18:55 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -472,20 +472,20 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":19225200.0,
-      "totalTickets":12958,
-      "totalShows":207,
-      "totalSeats":31905,
-      "occupancy":40.61
+      "totalGross":19301200.0,
+      "totalTickets":13023,
+      "totalShows":209,
+      "totalSeats":32444,
+      "occupancy":40.14
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":195283500.0,
-      "totalTickets":146386,
-      "totalShows":1925,
-      "totalSeats":332489,
-      "occupancy":44.03
+      "totalGross":195301500.0,
+      "totalTickets":146402,
+      "totalShows":1927,
+      "totalSeats":332829,
+      "occupancy":43.99
     },
     {
       "name":"Dune: Part Three",
@@ -510,8 +510,8 @@
       "slug":"eka-gei-sokari",
       "totalGross":28347450.0,
       "totalTickets":45343,
-      "totalShows":1602,
-      "totalSeats":325897,
+      "totalShows":1603,
+      "totalSeats":326030,
       "occupancy":13.91
     },
     {
@@ -519,9 +519,9 @@
       "slug":"thagappan",
       "totalGross":613050.0,
       "totalTickets":722,
-      "totalShows":68,
-      "totalSeats":13218,
-      "occupancy":5.46
+      "totalShows":69,
+      "totalSeats":13396,
+      "occupancy":5.39
     },
     {
       "name":"Maya Bonchi",
@@ -549,6 +549,15 @@
       "totalShows":71,
       "totalSeats":10587,
       "occupancy":15.85
+    },
+    {
+      "name":"The Hunger Games: Sunrise on the Reaping",
+      "slug":"the-hunger-games-sunrise-on-the-reaping",
+      "totalGross":7919100.0,
+      "totalTickets":4332,
+      "totalShows":242,
+      "totalSeats":33986,
+      "occupancy":12.75
     },
     {
       "name":"Dorothy",
@@ -702,15 +711,6 @@
       "totalShows":27,
       "totalSeats":3294,
       "occupancy":3.22
-    },
-    {
-      "name":"The Hunger Games: Sunrise on the Reaping",
-      "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":7881900.0,
-      "totalTickets":4301,
-      "totalShows":241,
-      "totalSeats":33865,
-      "occupancy":12.7
     },
     {
       "name":"Godzilla Minus Zero",
