@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 17:36:35 IST",
+  "last_updated":"2026-12-30 18:31:19 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,8 +31,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":98626850.0,
-      "totalTickets":140242,
+      "totalGross":98635250.0,
+      "totalTickets":140250,
       "totalShows":10066,
       "totalSeats":1975381,
       "occupancy":7.1
@@ -463,8 +463,8 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":11699100.0,
-      "totalTickets":16353,
+      "totalGross":11713400.0,
+      "totalTickets":16372,
       "totalShows":1880,
       "totalSeats":385680,
       "occupancy":4.24
@@ -472,17 +472,17 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":153750100.0,
-      "totalTickets":109342,
+      "totalGross":153901850.0,
+      "totalTickets":109441,
       "totalShows":2057,
       "totalSeats":356467,
-      "occupancy":30.67
+      "occupancy":30.7
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":792400.0,
-      "totalTickets":1436,
+      "totalGross":794150.0,
+      "totalTickets":1441,
       "totalShows":537,
       "totalSeats":118667,
       "occupancy":1.21
@@ -490,20 +490,20 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":7144300.0,
-      "totalTickets":8194,
+      "totalGross":7177580.0,
+      "totalTickets":8235,
       "totalShows":165,
       "totalSeats":31251,
-      "occupancy":26.22
+      "occupancy":26.35
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":12259250.0,
-      "totalTickets":6221,
+      "totalGross":12281200.0,
+      "totalTickets":6238,
       "totalShows":347,
       "totalSeats":57906,
-      "occupancy":10.74
+      "occupancy":10.77
     },
     {
       "name":"Thagappan",
@@ -517,17 +517,17 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":10960700.0,
-      "totalTickets":7309,
+      "totalGross":11086700.0,
+      "totalTickets":7393,
       "totalShows":232,
       "totalSeats":35494,
-      "occupancy":20.59
+      "occupancy":20.83
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":678100.0,
-      "totalTickets":778,
+      "totalGross":679700.0,
+      "totalTickets":780,
       "totalShows":151,
       "totalSeats":24262,
       "occupancy":3.21
@@ -562,20 +562,20 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":24653850.0,
-      "totalTickets":7402,
+      "totalGross":24660250.0,
+      "totalTickets":7405,
       "totalShows":217,
       "totalSeats":37959,
-      "occupancy":19.5
+      "occupancy":19.51
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5852700.0,
-      "totalTickets":3101,
+      "totalGross":5859900.0,
+      "totalTickets":3107,
       "totalShows":309,
       "totalSeats":42737,
-      "occupancy":7.26
+      "occupancy":7.27
     },
     {
       "name":"Kabali",
