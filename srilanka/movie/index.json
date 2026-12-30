@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 09:08:55 IST",
+  "last_updated":"2026-12-30 10:08:59 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":198516200.0,
-      "totalTickets":307895,
+      "totalGross":198540200.0,
+      "totalTickets":307937,
       "totalShows":9498,
       "totalSeats":1862457,
       "occupancy":16.53
@@ -355,8 +355,8 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":83342450.0,
-      "totalTickets":60122,
+      "totalGross":83345450.0,
+      "totalTickets":60124,
       "totalShows":1733,
       "totalSeats":305183,
       "occupancy":19.7
@@ -373,8 +373,8 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5672400.0,
-      "totalTickets":6690,
+      "totalGross":5677800.0,
+      "totalTickets":6696,
       "totalShows":939,
       "totalSeats":158182,
       "occupancy":4.23
@@ -661,44 +661,44 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":17384200.0,
-      "totalTickets":11700,
-      "totalShows":192,
-      "totalSeats":29725,
-      "occupancy":39.36
+      "totalGross":17627000.0,
+      "totalTickets":11859,
+      "totalShows":194,
+      "totalSeats":29942,
+      "occupancy":39.61
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":191956000.0,
-      "totalTickets":144214,
-      "totalShows":1875,
-      "totalSeats":324219,
-      "occupancy":44.48
+      "totalGross":192223800.0,
+      "totalTickets":144354,
+      "totalShows":1876,
+      "totalSeats":324419,
+      "occupancy":44.5
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":3863050.0,
-      "totalTickets":4024,
+      "totalGross":3866250.0,
+      "totalTickets":4028,
       "totalShows":146,
       "totalSeats":23289,
-      "occupancy":17.28
+      "occupancy":17.3
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":21336350.0,
-      "totalTickets":12215,
-      "totalShows":275,
-      "totalSeats":45389,
-      "occupancy":26.91
+      "totalGross":21541150.0,
+      "totalTickets":12335,
+      "totalShows":278,
+      "totalSeats":45681,
+      "occupancy":27.0
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":30356150.0,
-      "totalTickets":9685,
+      "totalGross":30357350.0,
+      "totalTickets":9686,
       "totalShows":200,
       "totalSeats":34345,
       "occupancy":28.2
@@ -706,38 +706,38 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":27969400.0,
-      "totalTickets":44616,
-      "totalShows":1565,
-      "totalSeats":318180,
+      "totalGross":28029400.0,
+      "totalTickets":44684,
+      "totalShows":1568,
+      "totalSeats":318799,
       "occupancy":14.02
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":2839350.0,
-      "totalTickets":5750,
-      "totalShows":471,
-      "totalSeats":106148,
+      "totalGross":2855550.0,
+      "totalTickets":5770,
+      "totalShows":472,
+      "totalSeats":106394,
       "occupancy":5.42
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":11745390.0,
-      "totalTickets":14338,
+      "totalGross":11811390.0,
+      "totalTickets":14396,
       "totalShows":116,
       "totalSeats":21628,
-      "occupancy":66.29
+      "occupancy":66.56
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":571650.0,
-      "totalTickets":686,
+      "totalGross":576250.0,
+      "totalTickets":691,
       "totalShows":64,
       "totalSeats":12741,
-      "occupancy":5.38
+      "occupancy":5.42
     },
     {
       "name":"Moonwalk",
@@ -760,11 +760,11 @@
     {
       "name":"Zero A.D: The Birth Of Christ",
       "slug":"zero-ad-the-birth-of-christ",
-      "totalGross":326200.0,
-      "totalTickets":195,
-      "totalShows":39,
-      "totalSeats":3631,
-      "occupancy":5.37
+      "totalGross":342400.0,
+      "totalTickets":204,
+      "totalShows":40,
+      "totalSeats":3657,
+      "occupancy":5.58
     },
     {
       "name":"Baththa",
