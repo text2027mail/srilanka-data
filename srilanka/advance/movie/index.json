@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 09:33:53 IST",
+  "last_updated":"2026-12-30 14:31:25 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -31,8 +31,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":98562200.0,
-      "totalTickets":140157,
+      "totalGross":98605200.0,
+      "totalTickets":140210,
       "totalShows":10066,
       "totalSeats":1975381,
       "occupancy":7.1
@@ -364,8 +364,8 @@
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":45308500.0,
-      "totalTickets":28777,
+      "totalGross":45313000.0,
+      "totalTickets":28780,
       "totalShows":2108,
       "totalSeats":369087,
       "occupancy":7.8
@@ -373,8 +373,8 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":1990050.0,
-      "totalTickets":2374,
+      "totalGross":1996350.0,
+      "totalTickets":2381,
       "totalShows":1122,
       "totalSeats":188669,
       "occupancy":1.26
@@ -427,11 +427,11 @@
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":3393000.0,
-      "totalTickets":1646,
+      "totalGross":3396800.0,
+      "totalTickets":1648,
       "totalShows":68,
       "totalSeats":7279,
-      "occupancy":22.61
+      "occupancy":22.64
     },
     {
       "name":"Teardrop Nation: Episode 1 and 2",
@@ -463,47 +463,47 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":11652700.0,
-      "totalTickets":16289,
+      "totalGross":11684850.0,
+      "totalTickets":16332,
       "totalShows":1880,
       "totalSeats":385680,
-      "occupancy":4.22
+      "occupancy":4.23
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":153464100.0,
-      "totalTickets":109125,
+      "totalGross":153668950.0,
+      "totalTickets":109278,
       "totalShows":2057,
       "totalSeats":356467,
-      "occupancy":30.61
+      "occupancy":30.66
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":787100.0,
-      "totalTickets":1424,
+      "totalGross":791350.0,
+      "totalTickets":1433,
       "totalShows":537,
       "totalSeats":118667,
-      "occupancy":1.2
+      "occupancy":1.21
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":6504700.0,
-      "totalTickets":7465,
-      "totalShows":159,
-      "totalSeats":30033,
-      "occupancy":24.86
+      "totalGross":6902950.0,
+      "totalTickets":7895,
+      "totalShows":163,
+      "totalSeats":30677,
+      "occupancy":25.74
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":12186050.0,
-      "totalTickets":6161,
+      "totalGross":12233450.0,
+      "totalTickets":6200,
       "totalShows":346,
       "totalSeats":57692,
-      "occupancy":10.68
+      "occupancy":10.75
     },
     {
       "name":"Thagappan",
@@ -517,11 +517,11 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":10848500.0,
-      "totalTickets":7230,
+      "totalGross":10929750.0,
+      "totalTickets":7290,
       "totalShows":232,
       "totalSeats":35494,
-      "occupancy":20.37
+      "occupancy":20.54
     },
     {
       "name":"Love Bite",
@@ -562,20 +562,29 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":24489150.0,
-      "totalTickets":7347,
+      "totalGross":24598550.0,
+      "totalTickets":7382,
       "totalShows":217,
       "totalSeats":37959,
-      "occupancy":19.36
+      "occupancy":19.45
     },
     {
       "name":"The Hunger Games: Sunrise on the Reaping",
       "slug":"the-hunger-games-sunrise-on-the-reaping",
-      "totalGross":5849100.0,
-      "totalTickets":3098,
+      "totalGross":5852700.0,
+      "totalTickets":3101,
       "totalShows":309,
       "totalSeats":42737,
-      "occupancy":7.25
+      "occupancy":7.26
+    },
+    {
+      "name":"Kabali",
+      "slug":"kabali",
+      "totalGross":0.0,
+      "totalTickets":0,
+      "totalShows":1,
+      "totalSeats":111,
+      "occupancy":0.0
     },
     {
       "name":"Meesaya Murukku 2",
