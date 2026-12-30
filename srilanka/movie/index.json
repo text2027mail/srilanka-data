@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-30 16:08:36 IST",
+  "last_updated":"2026-12-30 17:08:48 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -13,8 +13,8 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":198656250.0,
-      "totalTickets":308148,
+      "totalGross":198657450.0,
+      "totalTickets":308151,
       "totalShows":9503,
       "totalSeats":1863217,
       "occupancy":16.54
@@ -373,8 +373,8 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5695900.0,
-      "totalTickets":6719,
+      "totalGross":5696700.0,
+      "totalTickets":6721,
       "totalShows":942,
       "totalSeats":158731,
       "occupancy":4.23
@@ -445,11 +445,11 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":7070400.0,
-      "totalTickets":3386,
+      "totalGross":7079900.0,
+      "totalTickets":3391,
       "totalShows":69,
       "totalSeats":7523,
-      "occupancy":45.01
+      "occupancy":45.08
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
@@ -661,44 +661,44 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":18734450.0,
-      "totalTickets":12613,
+      "totalGross":18813650.0,
+      "totalTickets":12667,
       "totalShows":202,
       "totalSeats":30975,
-      "occupancy":40.72
+      "occupancy":40.89
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":194026050.0,
-      "totalTickets":145593,
-      "totalShows":1906,
-      "totalSeats":329660,
-      "occupancy":44.16
+      "totalGross":194220900.0,
+      "totalTickets":145705,
+      "totalShows":1907,
+      "totalSeats":329682,
+      "occupancy":44.2
     },
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":3909650.0,
-      "totalTickets":4063,
+      "totalGross":3919450.0,
+      "totalTickets":4070,
       "totalShows":148,
       "totalSeats":23735,
-      "occupancy":17.12
+      "occupancy":17.15
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":22183450.0,
-      "totalTickets":12665,
+      "totalGross":22247600.0,
+      "totalTickets":12692,
       "totalShows":290,
       "totalSeats":47303,
-      "occupancy":26.77
+      "occupancy":26.83
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":31202750.0,
-      "totalTickets":9961,
+      "totalGross":31205350.0,
+      "totalTickets":9963,
       "totalShows":203,
       "totalSeats":35066,
       "occupancy":28.41
@@ -706,47 +706,47 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":28248050.0,
-      "totalTickets":45093,
+      "totalGross":28282100.0,
+      "totalTickets":45164,
       "totalShows":1585,
       "totalSeats":322031,
-      "occupancy":14.0
+      "occupancy":14.02
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":2903700.0,
-      "totalTickets":5855,
+      "totalGross":2905200.0,
+      "totalTickets":5860,
       "totalShows":477,
       "totalSeats":107963,
-      "occupancy":5.42
+      "occupancy":5.43
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":13738560.0,
-      "totalTickets":16836,
+      "totalGross":13840140.0,
+      "totalTickets":16982,
       "totalShows":138,
       "totalSeats":26139,
-      "occupancy":64.41
+      "occupancy":64.97
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":585050.0,
-      "totalTickets":702,
+      "totalGross":592450.0,
+      "totalTickets":709,
       "totalShows":66,
       "totalSeats":12949,
-      "occupancy":5.42
+      "occupancy":5.48
     },
     {
       "name":"Moonwalk",
       "slug":"moonwalk",
-      "totalGross":1526050.0,
-      "totalTickets":1672,
+      "totalGross":1534450.0,
+      "totalTickets":1678,
       "totalShows":70,
       "totalSeats":10490,
-      "occupancy":15.94
+      "occupancy":16.0
     },
     {
       "name":"Naza",
