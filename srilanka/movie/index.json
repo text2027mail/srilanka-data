@@ -1,5 +1,5 @@
 {
-  "last_updated":"2026-12-31 21:08:45 IST",
+  "last_updated":"2026-12-31 22:08:45 IST",
   "movies":[
     {
       "name":"Man Hoyanne Premayak",
@@ -211,8 +211,8 @@
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5728250.0,
-      "totalTickets":6765,
+      "totalGross":5728750.0,
+      "totalTickets":6767,
       "totalShows":947,
       "totalSeats":159546,
       "occupancy":4.24
@@ -553,17 +553,17 @@
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":21192900.0,
-      "totalTickets":14302,
+      "totalGross":21218900.0,
+      "totalTickets":14318,
       "totalShows":234,
       "totalSeats":35636,
-      "occupancy":40.13
+      "occupancy":40.18
     },
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":197893650.0,
-      "totalTickets":148197,
+      "totalGross":197889950.0,
+      "totalTickets":148198,
       "totalShows":1997,
       "totalSeats":345243,
       "occupancy":42.93
@@ -580,11 +580,11 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":23499700.0,
-      "totalTickets":13354,
+      "totalGross":23514900.0,
+      "totalTickets":13362,
       "totalShows":322,
       "totalSeats":51766,
-      "occupancy":25.8
+      "occupancy":25.81
     },
     {
       "name":"Eka Gei Sokari",
@@ -616,11 +616,11 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":17310410.0,
-      "totalTickets":21439,
+      "totalGross":17337010.0,
+      "totalTickets":21473,
       "totalShows":178,
       "totalSeats":34285,
-      "occupancy":62.53
+      "occupancy":62.63
     },
     {
       "name":"Moonwalk",
@@ -634,11 +634,11 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":4012850.0,
-      "totalTickets":4144,
+      "totalGross":4015650.0,
+      "totalTickets":4146,
       "totalShows":152,
       "totalSeats":24196,
-      "occupancy":17.13
+      "occupancy":17.14
     },
     {
       "name":"Naza",
