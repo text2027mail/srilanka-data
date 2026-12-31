@@ -1,6 +1,42 @@
 {
-  "last_updated":"2027-01-01 00:19:17 IST",
+  "last_updated":"2027-01-01 01:19:23 IST",
   "movies":[
+    {
+      "name":"Avengers: Doomsday",
+      "slug":"avengers-doomsday",
+      "totalGross":197895450.0,
+      "totalTickets":148201,
+      "totalShows":1999,
+      "totalSeats":345702,
+      "occupancy":42.87
+    },
+    {
+      "name":"Maya Bonchi",
+      "slug":"maya-bonchi",
+      "totalGross":2956800.0,
+      "totalTickets":5982,
+      "totalShows":501,
+      "totalSeats":113630,
+      "occupancy":5.26
+    },
+    {
+      "name":"Dune: Part Three",
+      "slug":"dune-part-three",
+      "totalGross":32548050.0,
+      "totalTickets":10390,
+      "totalShows":212,
+      "totalSeats":37217,
+      "occupancy":27.92
+    },
+    {
+      "name":"The Angry Birds Movie 3",
+      "slug":"the-angry-birds-movie-3",
+      "totalGross":10400.0,
+      "totalTickets":8,
+      "totalShows":2,
+      "totalSeats":232,
+      "occupancy":3.45
+    },
     {
       "name":"Man Hoyanne Premayak",
       "slug":"man-hoyanne-premayak",
@@ -560,24 +596,6 @@
       "occupancy":40.18
     },
     {
-      "name":"Avengers: Doomsday",
-      "slug":"avengers-doomsday",
-      "totalGross":197889950.0,
-      "totalTickets":148198,
-      "totalShows":1997,
-      "totalSeats":345243,
-      "occupancy":42.93
-    },
-    {
-      "name":"Dune: Part Three",
-      "slug":"dune-part-three",
-      "totalGross":32510050.0,
-      "totalTickets":10380,
-      "totalShows":211,
-      "totalSeats":36912,
-      "occupancy":28.12
-    },
-    {
       "name":"King",
       "slug":"king",
       "totalGross":23514900.0,
@@ -603,15 +621,6 @@
       "totalShows":72,
       "totalSeats":13817,
       "occupancy":5.47
-    },
-    {
-      "name":"Maya Bonchi",
-      "slug":"maya-bonchi",
-      "totalGross":2956800.0,
-      "totalTickets":5982,
-      "totalShows":500,
-      "totalSeats":113523,
-      "occupancy":5.27
     },
     {
       "name":"Irandu Vaanam",
