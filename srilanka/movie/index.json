@@ -1,14 +1,14 @@
 {
-  "last_updated":"2027-01-01 05:20:01 IST",
+  "last_updated":"2027-01-01 05:28:37 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":198113400.0,
-      "totalTickets":148356,
-      "totalShows":2023,
-      "totalSeats":349818,
-      "occupancy":42.41
+      "totalGross":198130300.0,
+      "totalTickets":148367,
+      "totalShows":2025,
+      "totalSeats":350452,
+      "occupancy":42.34
     },
     {
       "name":"Maya Bonchi",
@@ -40,8 +40,8 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":28835900.0,
-      "totalTickets":46064,
+      "totalGross":28835200.0,
+      "totalTickets":46062,
       "totalShows":1682,
       "totalSeats":341870,
       "occupancy":13.47
@@ -114,9 +114,9 @@
       "slug":"kuwanna",
       "totalGross":13000.0,
       "totalTickets":13,
-      "totalShows":1,
-      "totalSeats":149,
-      "occupancy":8.72
+      "totalShows":2,
+      "totalSeats":279,
+      "occupancy":4.66
     },
     {
       "name":"Moonwalk",
