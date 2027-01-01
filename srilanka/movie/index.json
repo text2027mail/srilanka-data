@@ -1,23 +1,23 @@
 {
-  "last_updated":"2027-01-01 11:08:59 IST",
+  "last_updated":"2027-01-01 12:08:51 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":198793500.0,
-      "totalTickets":148784,
-      "totalShows":2048,
-      "totalSeats":355184,
-      "occupancy":41.89
+      "totalGross":199060500.0,
+      "totalTickets":148933,
+      "totalShows":2052,
+      "totalSeats":355854,
+      "occupancy":41.85
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":3000150.0,
-      "totalTickets":6086,
+      "totalGross":3021550.0,
+      "totalTickets":6119,
       "totalShows":530,
       "totalSeats":120483,
-      "occupancy":5.05
+      "occupancy":5.08
     },
     {
       "name":"Dune: Part Three",
@@ -31,53 +31,53 @@
     {
       "name":"The Angry Birds Movie 3",
       "slug":"the-angry-birds-movie-3",
-      "totalGross":257750.0,
-      "totalTickets":186,
-      "totalShows":22,
-      "totalSeats":2421,
-      "occupancy":7.68
+      "totalGross":339800.0,
+      "totalTickets":243,
+      "totalShows":24,
+      "totalSeats":2684,
+      "occupancy":9.05
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":29002150.0,
-      "totalTickets":46289,
-      "totalShows":1712,
-      "totalSeats":347298,
-      "occupancy":13.33
+      "totalGross":29094150.0,
+      "totalTickets":46478,
+      "totalShows":1717,
+      "totalSeats":348352,
+      "occupancy":13.34
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":19578910.0,
-      "totalTickets":24452,
-      "totalShows":205,
-      "totalSeats":39878,
-      "occupancy":61.32
+      "totalGross":20115250.0,
+      "totalTickets":25112,
+      "totalShows":212,
+      "totalSeats":41182,
+      "occupancy":60.98
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":21785750.0,
-      "totalTickets":14718,
-      "totalShows":259,
-      "totalSeats":39551,
-      "occupancy":37.21
+      "totalGross":22022950.0,
+      "totalTickets":14855,
+      "totalShows":261,
+      "totalSeats":39684,
+      "occupancy":37.43
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":23975600.0,
-      "totalTickets":13615,
+      "totalGross":24094900.0,
+      "totalTickets":13685,
       "totalShows":338,
       "totalSeats":53608,
-      "occupancy":25.4
+      "occupancy":25.53
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":199085350.0,
-      "totalTickets":308805,
+      "totalGross":199106250.0,
+      "totalTickets":308865,
       "totalShows":9550,
       "totalSeats":1871698,
       "occupancy":16.5
@@ -94,17 +94,17 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":4034050.0,
-      "totalTickets":4169,
+      "totalGross":4036450.0,
+      "totalTickets":4172,
       "totalShows":155,
       "totalSeats":24571,
-      "occupancy":16.97
+      "occupancy":16.98
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":83522450.0,
-      "totalTickets":60242,
+      "totalGross":83532950.0,
+      "totalTickets":60249,
       "totalShows":1735,
       "totalSeats":305471,
       "occupancy":19.72
@@ -139,17 +139,17 @@
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":677750.0,
-      "totalTickets":804,
+      "totalGross":698650.0,
+      "totalTickets":833,
       "totalShows":77,
       "totalSeats":14600,
-      "occupancy":5.51
+      "occupancy":5.71
     },
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":5742250.0,
-      "totalTickets":6782,
+      "totalGross":5744050.0,
+      "totalTickets":6784,
       "totalShows":949,
       "totalSeats":159906,
       "occupancy":4.24
@@ -166,20 +166,20 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":7144500.0,
-      "totalTickets":3425,
+      "totalGross":7171100.0,
+      "totalTickets":3439,
       "totalShows":70,
       "totalSeats":7622,
-      "occupancy":44.94
+      "occupancy":45.12
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":4431100.0,
-      "totalTickets":2145,
+      "totalGross":4434900.0,
+      "totalTickets":2147,
       "totalShows":62,
       "totalSeats":6578,
-      "occupancy":32.61
+      "occupancy":32.64
     },
     {
       "name":"Man Hoyanne Premayak",
