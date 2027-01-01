@@ -1,29 +1,29 @@
 {
-  "last_updated":"2027-01-01 16:09:00 IST",
+  "last_updated":"2027-01-01 17:08:59 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":199826700.0,
-      "totalTickets":149437,
+      "totalGross":200045150.0,
+      "totalTickets":149578,
       "totalShows":2062,
       "totalSeats":357178,
-      "occupancy":41.84
+      "occupancy":41.88
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":3071050.0,
-      "totalTickets":6250,
+      "totalGross":3085850.0,
+      "totalTickets":6285,
       "totalShows":531,
       "totalSeats":120583,
-      "occupancy":5.18
+      "occupancy":5.21
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":33211250.0,
-      "totalTickets":10589,
+      "totalGross":33214650.0,
+      "totalTickets":10591,
       "totalShows":219,
       "totalSeats":38764,
       "occupancy":27.32
@@ -31,53 +31,53 @@
     {
       "name":"The Angry Birds Movie 3",
       "slug":"the-angry-birds-movie-3",
-      "totalGross":483350.0,
-      "totalTickets":346,
+      "totalGross":521450.0,
+      "totalTickets":370,
       "totalShows":25,
       "totalSeats":2710,
-      "occupancy":12.77
+      "occupancy":13.65
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":29320200.0,
-      "totalTickets":46888,
+      "totalGross":29385200.0,
+      "totalTickets":46998,
       "totalShows":1723,
       "totalSeats":349531,
-      "occupancy":13.41
+      "occupancy":13.45
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":22092950.0,
-      "totalTickets":27315,
+      "totalGross":22442690.0,
+      "totalTickets":27763,
       "totalShows":226,
       "totalSeats":44261,
-      "occupancy":61.71
+      "occupancy":62.73
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":22733150.0,
-      "totalTickets":15340,
+      "totalGross":22927050.0,
+      "totalTickets":15449,
       "totalShows":267,
       "totalSeats":40598,
-      "occupancy":37.79
+      "occupancy":38.05
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":24749950.0,
-      "totalTickets":14058,
+      "totalGross":24838300.0,
+      "totalTickets":14105,
       "totalShows":344,
       "totalSeats":54308,
-      "occupancy":25.89
+      "occupancy":25.97
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":199171600.0,
-      "totalTickets":309095,
+      "totalGross":199172300.0,
+      "totalTickets":309097,
       "totalShows":9552,
       "totalSeats":1872134,
       "occupancy":16.51
@@ -94,17 +94,17 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":4093650.0,
-      "totalTickets":4227,
+      "totalGross":4123850.0,
+      "totalTickets":4261,
       "totalShows":157,
       "totalSeats":24779,
-      "occupancy":17.06
+      "occupancy":17.2
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":83546950.0,
-      "totalTickets":60259,
+      "totalGross":83555350.0,
+      "totalTickets":60265,
       "totalShows":1736,
       "totalSeats":305614,
       "occupancy":19.72
@@ -166,20 +166,20 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":7216700.0,
-      "totalTickets":3463,
+      "totalGross":7231900.0,
+      "totalTickets":3471,
       "totalShows":70,
       "totalSeats":7622,
-      "occupancy":45.43
+      "occupancy":45.54
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
       "slug":"teardrop-nation-episode-3-and-4",
-      "totalGross":4450100.0,
-      "totalTickets":2155,
+      "totalGross":4453900.0,
+      "totalTickets":2157,
       "totalShows":62,
       "totalSeats":6578,
-      "occupancy":32.76
+      "occupancy":32.79
     },
     {
       "name":"Man Hoyanne Premayak",
