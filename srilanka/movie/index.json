@@ -1,14 +1,14 @@
 {
-  "last_updated":"2027-01-01 22:08:55 IST",
+  "last_updated":"2027-01-01 22:29:56 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":200566600.0,
-      "totalTickets":149897,
+      "totalGross":200572300.0,
+      "totalTickets":149900,
       "totalShows":2063,
       "totalSeats":357200,
-      "occupancy":41.96
+      "occupancy":41.97
     },
     {
       "name":"Maya Bonchi",
@@ -49,11 +49,11 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":23350910.0,
-      "totalTickets":28922,
+      "totalGross":23352610.0,
+      "totalTickets":28923,
       "totalShows":226,
       "totalSeats":44261,
-      "occupancy":65.34
+      "occupancy":65.35
     },
     {
       "name":"Jumanji: Open World",
