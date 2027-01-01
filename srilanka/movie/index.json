@@ -1,11 +1,11 @@
 {
-  "last_updated":"2027-01-01 21:08:35 IST",
+  "last_updated":"2027-01-01 22:08:55 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":200521000.0,
-      "totalTickets":149879,
+      "totalGross":200566600.0,
+      "totalTickets":149897,
       "totalShows":2063,
       "totalSeats":357200,
       "occupancy":41.96
@@ -22,11 +22,11 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":33473450.0,
-      "totalTickets":10667,
+      "totalGross":33487050.0,
+      "totalTickets":10675,
       "totalShows":219,
       "totalSeats":38764,
-      "occupancy":27.52
+      "occupancy":27.54
     },
     {
       "name":"The Angry Birds Movie 3",
@@ -49,29 +49,29 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":23320810.0,
-      "totalTickets":28891,
+      "totalGross":23350910.0,
+      "totalTickets":28922,
       "totalShows":226,
       "totalSeats":44261,
-      "occupancy":65.27
+      "occupancy":65.34
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":23414450.0,
-      "totalTickets":15734,
+      "totalGross":23429450.0,
+      "totalTickets":15744,
       "totalShows":267,
       "totalSeats":40598,
-      "occupancy":38.76
+      "occupancy":38.78
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":25195900.0,
-      "totalTickets":14310,
+      "totalGross":25218000.0,
+      "totalTickets":14323,
       "totalShows":344,
       "totalSeats":54308,
-      "occupancy":26.35
+      "occupancy":26.37
     },
     {
       "name":"Eda Ra",
@@ -94,20 +94,20 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":4169650.0,
-      "totalTickets":4307,
+      "totalGross":4206050.0,
+      "totalTickets":4333,
       "totalShows":157,
       "totalSeats":24779,
-      "occupancy":17.38
+      "occupancy":17.49
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":83572150.0,
-      "totalTickets":60277,
+      "totalGross":83583350.0,
+      "totalTickets":60285,
       "totalShows":1736,
       "totalSeats":305614,
-      "occupancy":19.72
+      "occupancy":19.73
     },
     {
       "name":"Kuwanna",
