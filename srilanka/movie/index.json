@@ -1,14 +1,14 @@
 {
-  "last_updated":"2027-01-01 18:08:57 IST",
+  "last_updated":"2027-01-01 19:08:12 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":200198800.0,
-      "totalTickets":149686,
-      "totalShows":2062,
-      "totalSeats":357178,
-      "occupancy":41.91
+      "totalGross":200288200.0,
+      "totalTickets":149732,
+      "totalShows":2063,
+      "totalSeats":357200,
+      "occupancy":41.92
     },
     {
       "name":"Maya Bonchi",
@@ -22,62 +22,62 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":33365650.0,
-      "totalTickets":10629,
+      "totalGross":33412050.0,
+      "totalTickets":10645,
       "totalShows":219,
       "totalSeats":38764,
-      "occupancy":27.42
+      "occupancy":27.46
     },
     {
       "name":"The Angry Birds Movie 3",
       "slug":"the-angry-birds-movie-3",
-      "totalGross":521450.0,
-      "totalTickets":370,
+      "totalGross":623450.0,
+      "totalTickets":438,
       "totalShows":25,
       "totalSeats":2710,
-      "occupancy":13.65
+      "occupancy":16.16
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":29470800.0,
-      "totalTickets":47166,
+      "totalGross":29533350.0,
+      "totalTickets":47281,
       "totalShows":1723,
       "totalSeats":349531,
-      "occupancy":13.49
+      "occupancy":13.53
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":22732560.0,
-      "totalTickets":28141,
+      "totalGross":23012860.0,
+      "totalTickets":28443,
       "totalShows":226,
       "totalSeats":44261,
-      "occupancy":63.58
+      "occupancy":64.26
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":23055150.0,
-      "totalTickets":15523,
+      "totalGross":23250950.0,
+      "totalTickets":15629,
       "totalShows":267,
       "totalSeats":40598,
-      "occupancy":38.24
+      "occupancy":38.5
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":24958900.0,
-      "totalTickets":14147,
+      "totalGross":25034600.0,
+      "totalTickets":14206,
       "totalShows":344,
       "totalSeats":54308,
-      "occupancy":26.05
+      "occupancy":26.16
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":199178100.0,
-      "totalTickets":309124,
+      "totalGross":199181950.0,
+      "totalTickets":309135,
       "totalShows":9552,
       "totalSeats":1872134,
       "occupancy":16.51
@@ -94,17 +94,17 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":4131850.0,
-      "totalTickets":4271,
+      "totalGross":4138850.0,
+      "totalTickets":4276,
       "totalShows":157,
       "totalSeats":24779,
-      "occupancy":17.24
+      "occupancy":17.26
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":83559550.0,
-      "totalTickets":60268,
+      "totalGross":83565150.0,
+      "totalTickets":60272,
       "totalShows":1736,
       "totalSeats":305614,
       "occupancy":19.72
