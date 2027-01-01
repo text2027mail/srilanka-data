@@ -1,5 +1,5 @@
 {
-  "last_updated":"2027-01-02 02:16:15 IST",
+  "last_updated":"2027-01-02 03:18:58 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
@@ -40,20 +40,20 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":29684800.0,
-      "totalTickets":47586,
-      "totalShows":1743,
-      "totalSeats":353759,
+      "totalGross":29685900.0,
+      "totalTickets":47588,
+      "totalShows":1744,
+      "totalSeats":353892,
       "occupancy":13.45
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":23823410.0,
-      "totalTickets":29583,
-      "totalShows":231,
-      "totalSeats":45324,
-      "occupancy":65.27
+      "totalGross":23898310.0,
+      "totalTickets":29733,
+      "totalShows":232,
+      "totalSeats":45603,
+      "occupancy":65.2
     },
     {
       "name":"Jumanji: Open World",
@@ -76,10 +76,10 @@
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":199289200.0,
-      "totalTickets":309347,
-      "totalShows":9556,
-      "totalSeats":1872777,
+      "totalGross":199290800.0,
+      "totalTickets":309349,
+      "totalShows":9557,
+      "totalSeats":1872884,
       "occupancy":16.52
     },
     {
