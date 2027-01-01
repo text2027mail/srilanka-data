@@ -1,23 +1,23 @@
 {
-  "last_updated":"2027-01-01 05:28:37 IST",
+  "last_updated":"2027-01-01 06:08:58 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":198130300.0,
-      "totalTickets":148367,
-      "totalShows":2025,
-      "totalSeats":350452,
-      "occupancy":42.34
+      "totalGross":198138700.0,
+      "totalTickets":148384,
+      "totalShows":2026,
+      "totalSeats":350666,
+      "occupancy":42.31
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
       "totalGross":2956800.0,
       "totalTickets":5982,
-      "totalShows":512,
-      "totalSeats":116114,
-      "occupancy":5.15
+      "totalShows":514,
+      "totalSeats":116423,
+      "occupancy":5.14
     },
     {
       "name":"Dune: Part Three",
@@ -40,17 +40,17 @@
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":28835200.0,
-      "totalTickets":46062,
-      "totalShows":1682,
-      "totalSeats":341870,
+      "totalGross":28850800.0,
+      "totalTickets":46074,
+      "totalShows":1683,
+      "totalSeats":341991,
       "occupancy":13.47
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":17899710.0,
-      "totalTickets":22249,
+      "totalGross":17900710.0,
+      "totalTickets":22250,
       "totalShows":188,
       "totalSeats":36319,
       "occupancy":61.26
@@ -67,19 +67,19 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":23612900.0,
-      "totalTickets":13417,
-      "totalShows":329,
-      "totalSeats":52639,
-      "occupancy":25.49
+      "totalGross":23674100.0,
+      "totalTickets":13437,
+      "totalShows":331,
+      "totalSeats":52791,
+      "occupancy":25.45
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
       "totalGross":199019850.0,
       "totalTickets":308673,
-      "totalShows":9536,
-      "totalSeats":1869061,
+      "totalShows":9538,
+      "totalSeats":1869693,
       "occupancy":16.51
     },
     {
