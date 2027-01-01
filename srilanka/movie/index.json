@@ -1,41 +1,41 @@
 {
-  "last_updated":"2027-01-02 00:16:14 IST",
+  "last_updated":"2027-01-02 01:16:11 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":200578700.0,
-      "totalTickets":149908,
-      "totalShows":2064,
-      "totalSeats":357479,
-      "occupancy":41.93
+      "totalGross":200723100.0,
+      "totalTickets":149986,
+      "totalShows":2067,
+      "totalSeats":358138,
+      "occupancy":41.88
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
       "totalGross":3093250.0,
       "totalTickets":6297,
-      "totalShows":531,
-      "totalSeats":120583,
+      "totalShows":532,
+      "totalSeats":120690,
       "occupancy":5.22
     },
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":33487050.0,
-      "totalTickets":10675,
-      "totalShows":219,
-      "totalSeats":38764,
-      "occupancy":27.54
+      "totalGross":33582050.0,
+      "totalTickets":10700,
+      "totalShows":220,
+      "totalSeats":39069,
+      "occupancy":27.39
     },
     {
       "name":"The Angry Birds Movie 3",
       "slug":"the-angry-birds-movie-3",
-      "totalGross":637850.0,
-      "totalTickets":446,
-      "totalShows":25,
-      "totalSeats":2710,
-      "occupancy":16.46
+      "totalGross":679850.0,
+      "totalTickets":476,
+      "totalShows":27,
+      "totalSeats":2942,
+      "occupancy":16.18
     },
     {
       "name":"Eka Gei Sokari",
