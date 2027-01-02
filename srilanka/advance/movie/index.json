@@ -1,20 +1,20 @@
 {
-  "last_updated":"2027-01-02 14:31:30 IST",
+  "last_updated":"2027-01-02 17:12:05 IST",
   "movies":[
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
-      "totalGross":865400.0,
-      "totalTickets":1595,
-      "totalShows":625,
-      "totalSeats":138779,
+      "totalGross":867200.0,
+      "totalTickets":1599,
+      "totalShows":627,
+      "totalSeats":139255,
       "occupancy":1.15
     },
     {
       "name":"Kotu",
       "slug":"kotu",
-      "totalGross":2038650.0,
-      "totalTickets":2428,
+      "totalGross":2043150.0,
+      "totalTickets":2433,
       "totalShows":1131,
       "totalSeats":190148,
       "occupancy":1.28
@@ -22,74 +22,74 @@
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":158405450.0,
-      "totalTickets":112205,
+      "totalGross":158495300.0,
+      "totalTickets":112282,
       "totalShows":2252,
       "totalSeats":391984,
-      "occupancy":28.62
+      "occupancy":28.64
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":12576250.0,
-      "totalTickets":17613,
-      "totalShows":2086,
-      "totalSeats":425671,
-      "occupancy":4.14
+      "totalGross":12636800.0,
+      "totalTickets":17705,
+      "totalShows":2088,
+      "totalSeats":426147,
+      "occupancy":4.15
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
-      "totalGross":99117600.0,
-      "totalTickets":140997,
-      "totalShows":10137,
-      "totalSeats":1988428,
+      "totalGross":99132800.0,
+      "totalTickets":141047,
+      "totalShows":10138,
+      "totalSeats":1988666,
       "occupancy":7.09
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":15105750.0,
-      "totalTickets":17876,
+      "totalGross":15469900.0,
+      "totalTickets":18322,
       "totalShows":310,
       "totalSeats":62254,
-      "occupancy":28.71
+      "occupancy":29.43
     },
     {
       "name":"The Angry Birds Movie 3",
       "slug":"the-angry-birds-movie-3",
-      "totalGross":623150.0,
-      "totalTickets":448,
+      "totalGross":639450.0,
+      "totalTickets":459,
       "totalShows":75,
       "totalSeats":8501,
-      "occupancy":5.27
+      "occupancy":5.4
     },
     {
       "name":"Jumanji: Open World",
       "slug":"jumanji-open-world",
-      "totalGross":13474400.0,
-      "totalTickets":8927,
+      "totalGross":13551350.0,
+      "totalTickets":8983,
       "totalShows":327,
       "totalSeats":49709,
-      "occupancy":17.96
+      "occupancy":18.07
     },
     {
       "name":"Thagappan",
       "slug":"thagappan",
-      "totalGross":170500.0,
-      "totalTickets":242,
+      "totalGross":177700.0,
+      "totalTickets":251,
       "totalShows":91,
       "totalSeats":16298,
-      "occupancy":1.48
+      "occupancy":1.54
     },
     {
       "name":"King",
       "slug":"king",
-      "totalGross":14255150.0,
-      "totalTickets":7326,
+      "totalGross":14334400.0,
+      "totalTickets":7378,
       "totalShows":414,
       "totalSeats":65796,
-      "occupancy":11.13
+      "occupancy":11.21
     },
     {
       "name":"Kuwanna",
@@ -121,17 +121,17 @@
     {
       "name":"Dune: Part Three",
       "slug":"dune-part-three",
-      "totalGross":26358450.0,
-      "totalTickets":7913,
+      "totalGross":26434650.0,
+      "totalTickets":7934,
       "totalShows":241,
       "totalSeats":43515,
-      "occupancy":18.18
+      "occupancy":18.23
     },
     {
       "name":"Ramayana",
       "slug":"ramayana",
-      "totalGross":45494100.0,
-      "totalTickets":28901,
+      "totalGross":45504600.0,
+      "totalTickets":28908,
       "totalShows":2114,
       "totalSeats":369948,
       "occupancy":7.81
@@ -157,11 +157,11 @@
     {
       "name":"Love Bite",
       "slug":"love-bite",
-      "totalGross":741100.0,
-      "totalTickets":850,
+      "totalGross":771900.0,
+      "totalTickets":887,
       "totalShows":167,
       "totalSeats":26360,
-      "occupancy":3.22
+      "occupancy":3.36
     },
     {
       "name":"Teardrop Nation: Episode 3 and 4",
@@ -175,11 +175,11 @@
     {
       "name":"Teardrop Nation: Episode 1 and 2",
       "slug":"teardrop-nation-episode-1-and-2",
-      "totalGross":4944700.0,
-      "totalTickets":2427,
+      "totalGross":4954200.0,
+      "totalTickets":2432,
       "totalShows":83,
       "totalSeats":9036,
-      "occupancy":26.86
+      "occupancy":26.91
     },
     {
       "name":"Swapna Sundari",
