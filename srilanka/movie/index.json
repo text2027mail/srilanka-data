@@ -1,11 +1,11 @@
 {
-  "last_updated":"2027-01-02 05:18:48 IST",
+  "last_updated":"2027-01-02 05:47:45 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":201532050.0,
-      "totalTickets":150552,
+      "totalGross":201537550.0,
+      "totalTickets":150557,
       "totalShows":2092,
       "totalSeats":362705,
       "occupancy":41.51
@@ -15,8 +15,8 @@
       "slug":"maya-bonchi",
       "totalGross":3094350.0,
       "totalTickets":6300,
-      "totalShows":543,
-      "totalSeats":123174,
+      "totalShows":544,
+      "totalSeats":123307,
       "occupancy":5.11
     },
     {
@@ -33,24 +33,24 @@
       "slug":"the-angry-birds-movie-3",
       "totalGross":753450.0,
       "totalTickets":525,
-      "totalShows":37,
-      "totalSeats":4281,
-      "occupancy":12.26
+      "totalShows":38,
+      "totalSeats":4388,
+      "occupancy":11.96
     },
     {
       "name":"Eka Gei Sokari",
       "slug":"eka-gei-sokari",
-      "totalGross":29755950.0,
-      "totalTickets":47696,
-      "totalShows":1754,
-      "totalSeats":355723,
-      "occupancy":13.41
+      "totalGross":29816500.0,
+      "totalTickets":47767,
+      "totalShows":1756,
+      "totalSeats":356044,
+      "occupancy":13.42
     },
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":24333110.0,
-      "totalTickets":30406,
+      "totalGross":24335510.0,
+      "totalTickets":30409,
       "totalShows":237,
       "totalSeats":46574,
       "occupancy":65.29
@@ -67,11 +67,11 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":25439100.0,
-      "totalTickets":14464,
-      "totalShows":351,
-      "totalSeats":55181,
-      "occupancy":26.21
+      "totalGross":25527100.0,
+      "totalTickets":14519,
+      "totalShows":352,
+      "totalSeats":55292,
+      "occupancy":26.26
     },
     {
       "name":"Eda Ra",
@@ -87,9 +87,9 @@
       "slug":"doctor-bass",
       "totalGross":800.0,
       "totalTickets":4,
-      "totalShows":5,
-      "totalSeats":737,
-      "occupancy":0.54
+      "totalShows":6,
+      "totalSeats":842,
+      "occupancy":0.48
     },
     {
       "name":"Love Bite",
@@ -114,9 +114,9 @@
       "slug":"kuwanna",
       "totalGross":35600.0,
       "totalTickets":40,
-      "totalShows":5,
-      "totalSeats":747,
-      "occupancy":5.35
+      "totalShows":6,
+      "totalSeats":877,
+      "occupancy":4.56
     },
     {
       "name":"Moonwalk",
