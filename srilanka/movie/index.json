@@ -1,23 +1,23 @@
 {
-  "last_updated":"2027-01-02 05:47:45 IST",
+  "last_updated":"2027-01-02 06:08:38 IST",
   "movies":[
     {
       "name":"Avengers: Doomsday",
       "slug":"avengers-doomsday",
-      "totalGross":201537550.0,
-      "totalTickets":150557,
-      "totalShows":2092,
-      "totalSeats":362705,
-      "occupancy":41.51
+      "totalGross":201538250.0,
+      "totalTickets":150562,
+      "totalShows":2093,
+      "totalSeats":362919,
+      "occupancy":41.49
     },
     {
       "name":"Maya Bonchi",
       "slug":"maya-bonchi",
       "totalGross":3094350.0,
       "totalTickets":6300,
-      "totalShows":544,
-      "totalSeats":123307,
-      "occupancy":5.11
+      "totalShows":545,
+      "totalSeats":123483,
+      "occupancy":5.1
     },
     {
       "name":"Dune: Part Three",
@@ -49,8 +49,8 @@
     {
       "name":"Irandu Vaanam",
       "slug":"irandu-vaanam",
-      "totalGross":24335510.0,
-      "totalTickets":30409,
+      "totalGross":24333910.0,
+      "totalTickets":30407,
       "totalShows":237,
       "totalSeats":46574,
       "occupancy":65.29
@@ -67,20 +67,20 @@
     {
       "name":"King",
       "slug":"king",
-      "totalGross":25527100.0,
-      "totalTickets":14519,
-      "totalShows":352,
-      "totalSeats":55292,
-      "occupancy":26.26
+      "totalGross":25632400.0,
+      "totalTickets":14546,
+      "totalShows":353,
+      "totalSeats":55333,
+      "occupancy":26.29
     },
     {
       "name":"Eda Ra",
       "slug":"eda-ra",
       "totalGross":199396200.0,
       "totalTickets":309440,
-      "totalShows":9560,
-      "totalSeats":1873498,
-      "occupancy":16.52
+      "totalShows":9562,
+      "totalSeats":1874130,
+      "occupancy":16.51
     },
     {
       "name":"Doctor Bass",
